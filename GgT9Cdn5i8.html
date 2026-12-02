@@ -3,10 +3,15 @@
   <head>
     <title>InMotion1/S</title>
     <meta charset="UTF-8">
+    <meta name="version" content="ver.3.0.1">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="copyright" content="© NVIV 2025. Todos los derechos reservados.">
+    <meta name="author" content="NVIV">
+    <meta name="copyright" content="Copyright © 2026 NVIV. Todos los derechos reservados.">
+    <meta name="owner" content="NVIV">
+    <meta name="rights" content="Prohibida la reproducción o distribución no autorizada.">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     <link rel="icon" href="https://lh3.googleusercontent.com/d/1ZVbqUh4gOAcn5pDp9lHpYkyM0UMeVrGs=s2000">
-    <meta name="copyright" content="?? NVIV 2025. Todos los derechos reservados.">
     <style>
       html, body { margin: 0; padding: 0; overflow: hidden; width: 100vw; height: 100vh; background-color: #111; font-size: 15px; background-image: url('https://lh3.googleusercontent.com/d/1vj5zBMZduwk2uFZVLnamB0KlfRYPfA30=s3000'); background-repeat: no-repeat; background-size: cover; background-position: center; background-attachment: scroll; }
       * { box-sizing: border-box; }
@@ -46,14 +51,13 @@
       .pg-info { text-align: center; max-width: 100%; }
       .pg-desc { font-size: 0.8em; color: #666; padding: 0 1rem; }
       .img_private { pointer-events: none; touch-action: none; }
-      .links { width: 95%; height: 10em; background-color: #000; color: #FFF; background-repeat: no-repeat; background-position: center; background-size: contain; cursor: pointer; }
       .w50 { width: 50%; }
       #blocker { display: none; height: 100vh; width: 100vw; background-color: #000; align-items: center; justify-content: center; text-align: center; }
       #app { display: block; }
       @media screen and (orientation: landscape) { #app { display: none; } #blocker { display: flex; } }
       .rotada { transform: rotate(-90deg); transform-origin: center; display: block; }
       @media screen and (orientation: landscape) { html, body { margin: 0;  padding: 0;  overflow: hidden;  width: 100vw; height: 100vh; } #blocker.pagina { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 1000001; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: scroll; } }
-      mt35 { margin-top: 2.3em; }
+      .mt35 { margin-top: 2.3em; }
       .btn-glow { cursor: pointer; animation: pulseBtn 2s infinite; }
       @keyframes pulseBtn { 0% { text-shadow: 0 0 6px #FFF; } 50% { text-shadow: 0 0 15px #FFF; } 100% { text-shadow: 0 0 6px #FFF; } }
       .contenedor { width: 100%; height: 100vh; display: flex; justify-content: center; align-items: center; }
@@ -61,7 +65,6 @@
       .boton { width: 6rem; height: 4rem; background-color: #262626; border: none; padding: 0; cursor: pointer; background-size: cover; background-position: center; }
       .boton-link { display: inline-block; }
       .mt2 { margin-top: 2em; }
-      .boton-compra { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); padding: 12px 24px; font-size: 14px; background-color: #FF0000; color: #FFF; border: none; border-radius: 6px; cursor: pointer; transition: background-color 0.3s ease; }
       footer { width: 100%; text-align: center; position: absolute; bottom: calc(env(safe-area-inset-bottom) + 10px); left: 50%; transform: translateX(-50%); }
       .w100 { width: 100%; }
       .b1 { background-image: url('https://lh3.googleusercontent.com/d/1NdXmAeIZrelfhPacrjN8iBgFT6Jg5uGS=s3000'); background-repeat: no-repeat;  background-size: cover;  background-position: center;  background-attachment: scroll; }
@@ -71,7 +74,6 @@
       .pagina-secundaria { background-image: none !important; isolation: isolate; }
       .pagina-secundaria::before { content: ""; position: absolute; inset: 0; z-index: -1; background-image: var(--slide-bg-image, none); background-repeat: no-repeat; background-size: cover; background-position: center; opacity: 0; transition: opacity 650ms ease; pointer-events: none; }
       .pagina-secundaria.fondo-visible::before { opacity: 1; }
-      .b3 { background-image: url('https://lh3.googleusercontent.com/d/1cVLbDhKEkKoUgScDFaXcyr4YDe-10rcM=s2000'); background-repeat: no-repeat; background-size: cover;  background-position: center; background-attachment: scroll; }
       .red { --button-bg: #FF0000; background-color: #FF0000; }
       .black { --button-bg: #0F0F0F; background-color: #0F0F0F; }
       .gray { --button-bg: #A6A6A6; background-color: #A6A6A6; }
@@ -92,8 +94,8 @@
       .mb20e { margin-bottom: 20em; }
       .mb600 { margin-bottom: 600px; }
       button { border: none !important; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18); }
-      button, .boton-control, .estilo-btn, .close-btn, .boton, .boton-compra, .botonYT { transition: transform 0.12s ease, box-shadow 0.12s ease; }
-      button:active, .boton-control:active, .estilo-btn:active, .close-btn:active, .boton:active, .boton-compra:active { transform: scale(0.90); border-radius: 50%; }
+      button, .boton-control, .estilo-btn, .close-btn, .boton { transition: transform 0.12s ease, box-shadow 0.12s ease; }
+      button:active, .boton-control:active, .estilo-btn:active, .close-btn:active, .boton:active { transform: scale(0.90); border-radius: 50%; }
       .estilo-btn:active { transform: scale(0.90); border-radius: 10%; }
       .pagina-principal[data-index="11"] .boton:active { transform: scale(0.90); border-radius: 0; }
       #boton12, #botonPause, #boton13, #botonYT { outline: none; -webkit-tap-highlight-color: transparent; }
@@ -111,7 +113,7 @@
       #loginContainer button { padding: 16px; border: none; border-radius: 12px; background: #FF0000; font-size: 14px; cursor: pointer; }
       #loginContainer .error { color: #FF0000; text-align: center; font-size: 11px; }
       #loginContainer .help-container { margin-top: 2em; display: flex; justify-content: center; width: 100%; }
-      #loginContainer .help-btn { padding: 14px 28px; border: none; border-radius: 20px; background: #FF0000; color: #000; font-size: 14px; cursor: pointer; }
+      #loginContainer .help-btn { display: inline-block; padding: 14px 28px; border: none; border-radius: 20px; background: #FF0000; color: #000; font-size: 14px; cursor: pointer; text-decoration: none; text-align: center; }
       #appContainer { display: none; }
       #confirmacionBoton1Overlay { position: fixed; inset: 0; z-index: 2000000; display: none; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.72); pointer-events: auto; padding: 20px; }
       #confirmacionBoton1Box { width: min(86vw, 420px); background: rgba(0, 0, 0, 0.92); border-radius: 12px; padding: 18px; box-shadow: 0 0 24px rgba(255, 255, 255, 0.35); }
@@ -143,13 +145,13 @@
       <div class="wrapper">
         <div class="main-block">
           <div class="container">
-            <img src="https://lh3.googleusercontent.com/d/1SROoTwpSUj3eRXodLVwlT66-j3gfT3DV=s2000" class="header-img img_private">
+            <img src="https://lh3.googleusercontent.com/d/1SROoTwpSUj3eRXodLVwlT66-j3gfT3DV=s2000" class="header-img img_private" alt="InMotion">
             <input type="email" id="email" placeholder="Ingresa tu correo electrónico...">
             <button onclick="login()">Entrar</button>
             <div class="error" id="error"></div>
           </div>
           <div class="help-container">
-            <a href="https://t.me/+FtH5vBZmJns0MTJh" target="_blank"><button class="help-btn">Ayuda</button></a>
+            <a class="help-btn" href="https://t.me/+FtH5vBZmJns0MTJh" target="_blank" rel="noopener noreferrer" aria-label="Solicitar ayuda por Telegram">Ayuda</a>
           </div>
         </div>
       </div>
@@ -185,7 +187,7 @@
           </div>
           <div id="parte3" class="fullscreen hidden">
             <div id="contenedor-paginas" class="pg-config">
-              
+              <!-- 1 -->
               <div class="pagina-principal nodisp" data-index="1">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1q4HlMZSJHQ_bPFwCFXYP_WYMBOaq_lDV=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -205,7 +207,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Ym2Lg8gzMTbN5_nqSXbGIdMm2vsRZwgG=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 1p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/12DiYMEmqHYDPV7Jsxknar4ngAgg8Gdhu=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -261,7 +263,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 2 -->
               <div class="pagina-principal nodisp" data-index="2">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1351IdzbOzZq-GPH2HldZ0QwCGJsp0dvb=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -281,7 +283,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1pcXUbxnbdlsdEL9_iqzPNcXA_uRK1kSJ=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 2p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1yBG2GeShxJeNI8J_q-J_UygHdgZPqGF2=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -337,7 +339,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 3 -->
               <div class="pagina-principal nodisp" data-index="3">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1HtuNerJN02HF7l9BfyHweAGLbasYilsi=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -357,7 +359,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1SgXV0QxkuodoIhDmWHXGVUzapruALAZi=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 3p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1rP6t_4a6fRAMxVEjHvYRPv_wnBFib6nt=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -413,7 +415,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 4 -->
               <div class="pagina-principal nodisp" data-index="4">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/18ZKi67rgv6SXD8KfUT_nk4PA34tgdTDr=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -433,7 +435,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1sqINvPZRlHDQZmsSLQykaME761PK3K4i=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 4p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1-a9YUNhx_xYf_bjZ8YHHBXNA2Y4PIBhN=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -489,7 +491,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 5 -->
               <div class="pagina-principal nodisp" data-index="5">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/18ycUCYbouAdx6rdUD4qKpDv3Y3uvE5Ts=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -509,7 +511,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Ln25KIDzAdfKOuE0_-EshjIK-rpyiNbk=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 5p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ZTPvmMl6iUbIO2Fde7QJPDofHDapPeGl=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -565,7 +567,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 6 -->
               <div class="pagina-principal nodisp" data-index="6">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1--7Neiw4-Ffnje5UKEtIZIgIVzqgQel7=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -585,7 +587,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1r76cDLigHCMl-vFFoJ_WOmmSzisoggOK=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 6p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1x9C2IJ4JDhMI4cHzdFB5Hn1Kv4JjlPUG=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -641,7 +643,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 7 -->
               <div class="pagina-principal nodisp" data-index="7">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/17pgITYh5P42Xe5SP2B78CNXpXq-GDOuI=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -661,7 +663,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ZrXzpEZUM8mh6S33M6ambVd9UrqZXKRk=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 7p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1VBwRQ7lCm3hXDFhtdtQy8fUWgu0buzdd=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -717,7 +719,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 8 -->
               <div class="pagina-principal nodisp" data-index="8">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1u0SitxT295KvGw52iybZyCCPy1-pqZOw=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -737,7 +739,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1jh9PpWmhtJCbhN57EItQljhoWqqSxU4I=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 8p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1gWiSDwBNei08YcefbWrx8QB4uhXLJyx9=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -793,7 +795,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 9 -->
               <div class="pagina-principal nodisp" data-index="9">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ON0FCMzcEZ6uEiwnbXBjiAm4bhF6uWFe=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
@@ -813,7 +815,7 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1rumwnIfCgXZJfegsTQQf11jB0G4_0te6=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+              <!-- 9p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1BpYfr0pOY17p_GHUVLqTjtoJxRAz-Awj=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                   <div class="texto-secundario img_private">
@@ -869,7 +871,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 10 -->
               <div class="pagina-principal nodisp b2" data-index="10">
                 <div class="pg-info img_private">
                   <div>
@@ -881,7 +883,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 11 -->
               <div class="pagina-principal nodisp b2" data-index="11">
                 <div class="pg-info">
                   <div>
@@ -891,15 +893,9 @@
                     <img src="https://lh3.googleusercontent.com/d/1o4-WmcMDam7xrroBGi9CwzdLQSxEV_Oo=s2000" class="w100 mb1e img_private" alt="info-2">
                     <div class="contenedor">
                       <div class="grid-botones">
-                        <a class="boton-link" href="https://intellysis-dev.github.io/inmotion1.github.io/index.html" target="_blank">
-                          <button class="boton" style="background-image:url('https://lh3.googleusercontent.com/d/1obW7OEYPGPKpskvi5s5UT-nTYGIvjA_X=s2000');"></button>
-                        </a>
-                        <a class="boton-link" href="https://x.com/InMotionDevs" target="_blank">
-                          <button class="boton" style="background-image:url('https://lh3.googleusercontent.com/d/1XQTt0Szkgh0YgLeo4nrm1oS33cHV_Yz0=s2000');"></button>
-                        </a>
-                        <a class="boton-link" href="https://t.me/+FtH5vBZmJns0MTJh" target="_blank">
-                          <button class="boton" style="background-image:url('https://lh3.googleusercontent.com/d/1rnfQxdXkQHABsYKb6cesRM5T10WkxVWW=s2000');"></button>
-                        </a>
+                        <a class="boton-link boton" href="https://intellysis-dev.github.io/inmotion1.github.io/index.html" target="_blank" rel="noopener noreferrer" aria-label="Sitio web de InMotion" style="background-image:url('https://lh3.googleusercontent.com/d/1obW7OEYPGPKpskvi5s5UT-nTYGIvjA_X=s2000');"></a>
+                        <a class="boton-link boton" href="https://x.com/InMotionDevs" target="_blank" rel="noopener noreferrer" aria-label="InMotion en X" style="background-image:url('https://lh3.googleusercontent.com/d/1XQTt0Szkgh0yGLeo4nrm1oS33cHV_Yz0=s2000');"></a>
+                        <a class="boton-link boton" href="https://t.me/+FtH5vBZmJns0MTJh" target="_blank" rel="noopener noreferrer" aria-label="Comunidad de InMotion en Telegram" style="background-image:url('https://lh3.googleusercontent.com/d/1rnfQxdXkQHABsYKb6cesRM5T10WkxVWW=s2000');"></a>
                         <div class="mb600"></div>
                       </div>
                     </div>
@@ -945,7 +941,7 @@
       </div>
     </div>
     <script>
-      const LOGIN_ENABLED = 0; // setting //
+      const LOGIN_ENABLED = 0; // login //
       if (LOGIN_ENABLED === 0) entrar();
       const checkem = { "inmotion@email.com": 1, "test1@email.com": 0, "test2@email.com": 0 };
       function validar(email) {
@@ -990,6 +986,8 @@
         };
         let currentPlaylist = '';
         let playlistActivaReproduciendo = false;
+        let playlistIntroActiva = false;
+        let introFadeTimer = null;
         const dataIndexPlaylist12 = ['1', '2', '6', '7', '8', '9'];
         const dataIndexPlaylist13 = ['3', '4', '5'];
         let player;
@@ -1000,6 +998,9 @@
         let playerExtraNext;
         let playerExtraReady = false;
         let playerExtraNextReady = false;
+        let playerRandomReady = false;
+        let pendingRandomVideoId = null;
+        let pendingExtraTransitionForce = null;
         let extraMonitorTimer = null;
         let extraFadeTimer = null;
         let extraTransition = null;
@@ -1031,6 +1032,25 @@
         let fadeTimer = null;
         let volumeFadeTimer = null;
         let fadeTransition = null;
+        function cancelarTransicionPrincipal({ restaurarSalida = true, detenerEntrada = true } = {}) {
+          if (fadeTimer) {
+            clearInterval(fadeTimer);
+            fadeTimer = null;
+          }
+          const transicion = fadeTransition;
+          if (transicion) {
+            try {
+              if (restaurarSalida) {
+                transicion.outgoing.setVolume(100);
+                transicion.outgoing.unMute();
+              }
+            } catch (_) {}
+            if (detenerEntrada) {
+              try { transicion.incoming.stopVideo(); } catch (_) {}
+            }
+          }
+          fadeTransition = null;
+        }
         function asegurarPantallaCompleta() {
           if (document.fullscreenElement) return;
           const elem = document.documentElement;
@@ -1059,15 +1079,10 @@
               control.style.backgroundColor = "";
               control.style.color = color;
             });
-            if (fadeTimer) { clearInterval(fadeTimer); fadeTimer = null; }
-            if (fadeTransition) {
-              fadeTransition.outgoing.setVolume(100);
-              fadeTransition.outgoing.unMute();
-              fadeTransition.incoming.stopVideo();
-            }
-            fadeTransition = null;
+            cancelarTransicionPrincipal();
+            cancelarDesvanecidoVolumen();
+            mantenerDiscoDuranteFadeSalida = false;
             const idx = btn.dataset.index;
-            if (/^[1-9]$/.test(idx)) precalentarDisco(idx);
             if (/^[1-9]$/.test(idx)) prepararBufferReels(idx);
             document.getElementById("boton13").disabled = false;
             document.getElementById("boton13").classList.remove("is-playing");
@@ -1076,12 +1091,38 @@
               if (control) control.style.display = ocultarControles ? "none" : "";
             });
             activeStyleIndex = idx;
+            if (/^[1-9]$/.test(idx)) {
+              iniciarRetardoInicioDisco();
+            } else {
+              cancelarRetardoInicioDisco();
+            }
             reiniciarTemporizadorControles();
             isPaused = false;
             const pauseIcon = document.querySelector("#botonPause i");
             if (pauseIcon) pauseIcon.className = "fa-solid fa-pause";
-            currentPlaylist = playlistIDs[idx];
-            loadYouTube(currentPlaylist);
+            if (idx === "10" || idx === "11") {
+              if (playlistIntroActiva && introFadeTimer) {
+                cancelarDesvanecidoPlaylistIntro();
+                document.getElementById("botonPause").disabled = false;
+                currentPlaylist = playlistIDs[10];
+                playlistActivaReproduciendo = true;
+                try {
+                  if (player && playerReady) {
+                    player.unMute();
+                    player.setVolume(30);
+                    if (player.getPlayerState() !== YT.PlayerState.PLAYING) player.playVideo();
+                  }
+                } catch (_) {}
+              }
+            } else {
+              currentPlaylist = playlistIDs[idx];
+              if (/^[1-9]$/.test(idx) && playlistIntroActiva) {
+                const playlistSeleccionada = currentPlaylist;
+                desvanecerPlaylistIntro(() => loadYouTube(playlistSeleccionada));
+              } else {
+                loadYouTube(currentPlaylist);
+              }
+            }
             sincronizarDiscos();
             if (dataIndexPlaylist12.includes(idx)) {
               currentExtraPlaylist = playlistIDs[12];
@@ -1091,6 +1132,7 @@
               loadYouTubeExtra(currentExtraPlaylist);
             } else {
               currentExtraPlaylist = "";
+              pendingExtraPlaylist = null;
               detenerCicloExtra();
               if (playerExtra && typeof playerExtra.stopVideo === "function") playerExtra.stopVideo();
             }
@@ -1099,8 +1141,18 @@
             });
             document.getElementById('parte2').classList.add('hidden');
             document.getElementById('parte3').classList.remove('hidden');
-            document.getElementById('logo').style.color = bg;
+            actualizarVisibilidadBotonDisco();
           };
+        });
+        function actualizarVisibilidadBotonDisco() {
+          const boton = document.getElementById("botonDisco");
+          const pagina = document.querySelector(`.pagina-principal[data-index="${activeStyleIndex}"]`);
+          boton.style.display = /^[1-9]$/.test(activeStyleIndex) && pagina && pagina.scrollTop > 1 ? "" : "none";
+        }
+        document.querySelectorAll(".pagina-principal").forEach(pagina => {
+          pagina.addEventListener("scroll", () => {
+            if (pagina.dataset.index === activeStyleIndex) actualizarVisibilidadBotonDisco();
+          }, { passive: true });
         });
         const boton12Control = document.getElementById("boton12");
         boton12Control.addEventListener("pointerdown", () => {
@@ -1112,18 +1164,38 @@
         document.getElementById('boton12').onclick = () => {
           const boton12 = document.getElementById("boton12");
           if (boton12.disabled) return;
-          const reproductores = obtenerReproductoresPausa();
+          cancelarRetardoInicioDisco();
+          const fadeIntroEnCurso = playlistIntroActiva && Boolean(introFadeTimer);
+          if (fadeIntroEnCurso) {
+            cancelarDesvanecidoPlaylistIntro();
+            document.getElementById("botonPause").disabled = false;
+            currentPlaylist = playlistIDs[10];
+            playlistActivaReproduciendo = true;
+            try {
+              if (player && playerReady) {
+                player.unMute();
+                player.setVolume(30);
+                if (player.getPlayerState() !== YT.PlayerState.PLAYING) player.playVideo();
+              }
+            } catch (_) {}
+          }
+          const conservarPlaylistIntro = playlistIntroActiva;
+          mantenerDiscoDuranteFadeSalida = !conservarPlaylistIntro && /^[1-9]$/.test(activeStyleIndex);
+          const reproductores = obtenerReproductoresPausa().filter(deck =>
+            !(conservarPlaylistIntro && deck === player)
+          );
           const volumenes = reproductores.map(deck => {
             try { return { deck, volumen: deck.getVolume() }; }
             catch (_) { return { deck, volumen: 100 }; }
           });
           cancelarDesvanecidoVolumen();
+          cancelarTransicionPrincipal({ restaurarSalida: false, detenerEntrada: false });
           boton12.disabled = true;
           botonPause.disabled = true;
           document.getElementById("boton13").disabled = true;
           document.getElementById("botonYT").disabled = true;
-          isPaused = true;
-          iconPause.className = "fa-solid fa-play";
+          isPaused = conservarPlaylistIntro ? false : true;
+          iconPause.className = conservarPlaylistIntro ? "fa-solid fa-pause" : "fa-solid fa-play";
           sincronizarDiscos();
           const inicio = Date.now();
           volumeFadeTimer = setInterval(() => {
@@ -1140,16 +1212,23 @@
               if (playerNext) playerNext.stopVideo();
               if (playerExtra) playerExtra.stopVideo();
               detenerCicloExtra();
+              pendingRandomVideoId = null;
               if (playerRandom) playerRandom.stopVideo();
               currentExtraPlaylist = "";
-              currentPlaylist = "";
+              if (!conservarPlaylistIntro) currentPlaylist = "";
               activeStyleIndex = "";
+              mantenerDiscoDuranteFadeSalida = false;
               reiniciarTemporizadorControles();
               document.querySelectorAll(".pagina-principal").forEach(div => { div.style.display = "none"; });
               document.getElementById("parte3").classList.add("hidden");
               document.getElementById("parte2").classList.remove("hidden");
               boton12.disabled = false;
-              botonPause.classList.remove("is-playing");
+              if (!conservarPlaylistIntro) {
+                reproducirPlaylistIntro();
+                isPaused = false;
+                iconPause.className = "fa-solid fa-pause";
+                botonPause.classList.add("is-playing");
+              }
               botonPause.disabled = false;
               document.getElementById("boton13").classList.remove("is-playing");
               document.getElementById("boton13").disabled = false;
@@ -1205,15 +1284,66 @@
           };
         });
         const discoGifs = new Map();
+        const maxDiscosEnMemoria = 1;
+        let relojDiscos = 0;
+        let retardoInicioDiscoActivo = false;
+        let retardoInicioDiscoTimer = null;
+        let mantenerDiscoDuranteFadeSalida = false;
+        function cancelarRetardoInicioDisco() {
+          if (retardoInicioDiscoTimer) {
+            clearTimeout(retardoInicioDiscoTimer);
+            retardoInicioDiscoTimer = null;
+          }
+          retardoInicioDiscoActivo = false;
+        }
+        function iniciarRetardoInicioDisco() {
+          cancelarRetardoInicioDisco();
+          retardoInicioDiscoActivo = true;
+          retardoInicioDiscoTimer = setTimeout(() => {
+            retardoInicioDiscoActivo = false;
+            retardoInicioDiscoTimer = null;
+            sincronizarDiscos();
+          }, 3000);
+        }
+        function recortarCacheDiscos(protegido = null) {
+          const preparados = [...discoGifs.values()].filter(disco => {
+            return disco.imageLoading || (disco.image.complete && disco.image.naturalWidth > 0);
+          });
+          while (preparados.length > maxDiscosEnMemoria) {
+            const candidatos = preparados
+              .filter(disco => disco !== protegido && disco.index !== activeStyleIndex)
+              .sort((a, b) => a.ultimoUso - b.ultimoUso);
+            if (!candidatos.length) return;
+            const liberar = candidatos[0];
+            liberar.image.removeAttribute("src");
+            liberar.imageLoading = false;
+            liberar.frozen = false;
+            liberar.hasFrame = false;
+            if (liberar.canvas.width !== 1) liberar.canvas.width = 1;
+            if (liberar.canvas.height !== 1) liberar.canvas.height = 1;
+            preparados.splice(preparados.indexOf(liberar), 1);
+          }
+        }
+        function liberarImagenDisco(disco) {
+          if (!disco) return;
+          disco.image.removeAttribute("src");
+          disco.imageLoading = false;
+        }
         function precalentarDisco(indice) {
+          if (String(indice) !== String(activeStyleIndex)) return;
           const slide = document.querySelector(`.pagina-principal[data-index="${indice}"] > .pagina-secundaria:first-child`);
           const disco = slide && discoGifs.get(slide);
-          if (!disco || disco.imageLoading || disco.image.complete && disco.image.naturalWidth) return;
-          disco.imageFailed = false;
+          if (!disco || disco.slide.dataset.fondoVisible !== "true") return;
+          disco.ultimoUso = ++relojDiscos;
+          if (disco.imageLoading || disco.image.complete && disco.image.naturalWidth) {
+            recortarCacheDiscos(disco);
+            return;
+          }
           disco.imageLoading = true;
           disco.image.decoding = "async";
           disco.image.fetchPriority = "high";
           disco.image.src = disco.url;
+          recortarCacheDiscos(disco);
         }
         function prepararBufferReels(indice) {
           const pagina = document.querySelector(`.pagina-principal[data-index="${indice}"]`);
@@ -1227,38 +1357,41 @@
               precargarFondoSlide(slide, url);
             });
         }
-        function iniciarCapturaDisco(disco) {
-          if (disco.timer || !disco.image.complete || !disco.image.naturalWidth) return;
-          const dibujar = () => {
-            const ratio = Math.min(window.devicePixelRatio || 1, 2);
-            const width = Math.max(1, Math.round(disco.slide.clientWidth * ratio));
-            const height = Math.max(1, Math.round(disco.slide.clientHeight * ratio));
-            if (disco.canvas.width !== width || disco.canvas.height !== height) {
-              disco.canvas.width = width;
-              disco.canvas.height = height;
-            }
-            const scale = Math.max(width / disco.image.naturalWidth, height / disco.image.naturalHeight);
-            const drawWidth = disco.image.naturalWidth * scale;
-            const drawHeight = disco.image.naturalHeight * scale;
-            const ctx = disco.context;
-            ctx.clearRect(0, 0, width, height);
-            ctx.drawImage(disco.image, (width - drawWidth) / 2, (height - drawHeight) / 2, drawWidth, drawHeight);
-            try {
-              ctx.getImageData(0, 0, 1, 1);
-              disco.canFreeze = true;
-              disco.hasFrame = true;
-            } catch (_) { disco.canFreeze = false; }
-          };
-          dibujar();
-          disco.timer = setInterval(dibujar, 100);
+        function capturarFotogramaDisco(disco) {
+          if (!disco.image.complete || !disco.image.naturalWidth || !disco.context) return false;
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          const width = Math.max(1, Math.round(disco.slide.clientWidth * ratio));
+          const height = Math.max(1, Math.round(disco.slide.clientHeight * ratio));
+          if (disco.canvas.width !== width || disco.canvas.height !== height) {
+            disco.canvas.width = width;
+            disco.canvas.height = height;
+          }
+          const scale = Math.max(width / disco.image.naturalWidth, height / disco.image.naturalHeight);
+          const drawWidth = disco.image.naturalWidth * scale;
+          const drawHeight = disco.image.naturalHeight * scale;
+          const x = (width - drawWidth) / 2;
+          const y = (height - drawHeight) / 2;
+          try {
+            disco.context.clearRect(0, 0, width, height);
+            disco.context.drawImage(disco.image, x, y, drawWidth, drawHeight);
+            disco.hasFrame = true;
+            return true;
+          } catch (_) {
+            disco.hasFrame = false;
+            return false;
+          }
         }
         function detenerCapturaDisco(disco, congelar) {
-          if (disco.timer) { clearInterval(disco.timer); disco.timer = null; }
-          if (congelar && disco.canFreeze && disco.hasFrame) {
+          if (congelar && disco.hasFrame) {
             disco.canvas.style.display = "block";
-          } else {
-            disco.canvas.style.display = "none";
-            if (!congelar) { disco.canvas.width = 1; disco.canvas.height = 1; disco.hasFrame = false; }
+            return;
+          }
+          disco.canvas.style.display = "none";
+          if (!congelar) {
+            if (disco.canvas.width !== 1) disco.canvas.width = 1;
+            if (disco.canvas.height !== 1) disco.canvas.height = 1;
+            disco.hasFrame = false;
+            disco.frozen = false;
           }
         }
         for (let index = 1; index <= 9; index++) {
@@ -1273,39 +1406,51 @@
           const image = new Image();
           image.crossOrigin = "anonymous";
           image.decoding = "async";
-          const disco = { index: String(index), slide, url, canvas, context: canvas.getContext("2d"), image, timer: null, canFreeze: false, hasFrame: false, imageFailed: false, imageLoading: false };
+          const disco = { index: String(index), slide, url, canvas, context: canvas.getContext("2d"), image, hasFrame: false, frozen: false, imageLoading: false, ultimoUso: 0 };
           discoGifs.set(slide, disco);
-          image.onload = () => { disco.imageLoading = false; disco.imageFailed = false; sincronizarDiscos(); };
-          image.onerror = () => { disco.canFreeze = false; disco.imageFailed = true; disco.imageLoading = false; };
+          image.onload = () => { disco.imageLoading = false; sincronizarDiscos(); };
+          image.onerror = () => { disco.imageLoading = false; };
         }
-        document.querySelectorAll("#parte2 .estilo-btn[data-index]").forEach(btn => {
-          const preparar = () => { if (/^[1-9]$/.test(btn.dataset.index)) precalentarDisco(btn.dataset.index); };
-          btn.addEventListener("pointerenter", preparar, { passive: true });
-          btn.addEventListener("pointerdown", preparar, { passive: true });
-          btn.addEventListener("focus", preparar);
-        });
         function sincronizarDiscos() {
-          const reproduciendo = playlistActivaReproduciendo && !isPaused && [player, fadeTransition && fadeTransition.incoming].some(deck => {
+          const reproduciendo = playlistActivaReproduciendo && (!isPaused || mantenerDiscoDuranteFadeSalida) && !retardoInicioDiscoActivo && [player, fadeTransition && fadeTransition.incoming].some(deck => {
             try { return deck && deck.getPlayerState() === YT.PlayerState.PLAYING; } catch (_) { return false; }
           });
           discoGifs.forEach(disco => {
             const activo = disco.index === activeStyleIndex;
+            const visible = activo && disco.slide.dataset.fondoVisible === "true";
             const imagenLista = disco.image.complete && disco.image.naturalWidth > 0;
-            if (activo) precalentarDisco(disco.index);
-            if (activo && reproduciendo) {
+            if (!visible) {
+              disco.slide.classList.remove("fondo-visible");
+              disco.slide.style.removeProperty("--slide-bg-image");
+              detenerCapturaDisco(disco, false);
+              liberarImagenDisco(disco);
+              return;
+            }
+            disco.ultimoUso = ++relojDiscos;
+            if (reproduciendo) {
+              liberarImagenDisco(disco);
+              disco.frozen = false;
+              detenerCapturaDisco(disco, false);
               disco.slide.style.setProperty("--slide-bg-image", `url("${disco.url}")`);
               disco.slide.classList.add("fondo-visible");
-              disco.canvas.style.display = "none";
-              if (imagenLista) iniciarCapturaDisco(disco);
-            } else {
-              disco.slide.classList.remove("fondo-visible");
-              if (activo && imagenLista && !disco.hasFrame) iniciarCapturaDisco(disco);
-              detenerCapturaDisco(disco, activo);
+              return;
             }
+            disco.slide.classList.remove("fondo-visible");
+            if (!imagenLista) {
+              precalentarDisco(disco.index);
+              detenerCapturaDisco(disco, false);
+              return;
+            }
+            if (!disco.frozen) {
+              disco.frozen = capturarFotogramaDisco(disco);
+              liberarImagenDisco(disco);
+            }
+            detenerCapturaDisco(disco, disco.frozen && disco.hasFrame);
           });
+          recortarCacheDiscos();
         }
         const precargasFondos = new Map();
-        const maxFondosEnCache = 6;
+        const maxFondosEnCache = 4;
         let relojFondos = 0;
         function recortarCacheFondos() {
           while (precargasFondos.size > maxFondosEnCache) {
@@ -1369,18 +1514,24 @@
               el.classList.remove("fondo-visible");
               el.style.removeProperty("--slide-bg-image");
               const recurso = precargasFondos.get(el);
-              if (recurso) recurso.ultimoUso = ++relojFondos;
+              if (recurso) {
+                recurso.ultimoUso = ++relojFondos;
+                if (!recurso.cargado && recurso.image) recurso.image.fetchPriority = "low";
+              }
               recortarCacheFondos();
             }
           });
-        }, { root: null, rootMargin: "150% 0px", threshold: 0 });
+        }, { root: null, rootMargin: "100% 0px", threshold: 0 });
         const observerVisibilidadFondos = new IntersectionObserver(entries => {
           entries.forEach(entry => {
             const el = entry.target;
-            if (el.dataset.discoGif === "true") { sincronizarDiscos(); return; }
+            el.dataset.fondoVisible = entry.isIntersecting && entry.intersectionRatio >= 0.5 ? "true" : "false";
+            if (el.dataset.discoGif === "true") {
+              sincronizarDiscos();
+              return;
+            }
             const url = el.dataset.bg || el.dataset.originalBg;
             if (!url) return;
-            el.dataset.fondoVisible = entry.isIntersecting && entry.intersectionRatio >= 0.5 ? "true" : "false";
             if (el.dataset.fondoVisible === "true") precargarFondoSlide(el, url);
             else el.classList.remove("fondo-visible");
           });
@@ -1514,16 +1665,12 @@
               onError: manejarErrorPlayer
             }
           });
-          playerRandom = new YT.Player('yt-random-player', {
-            height: '0', width: '0',
-            playerVars: { autoplay: 1, controls: 0, rel: 0 },
-            events: {
-              onStateChange: event => {
-                if (event.data === YT.PlayerState.ENDED) finalizarReproduccionYT();
-              },
-              onError: () => finalizarReproduccionYT()
-            }
-          });
+          if (pendingExtraPlaylist) crearPlayerExtra();
+          if (pendingRandomVideoId) crearPlayerRandom();
+          if (pendingExtraTransitionForce !== null) crearPlayerExtraNext();
+        }
+        function crearPlayerExtra() {
+          if (!window.YT || playerExtra) return;
           playerExtra = new YT.Player('playerExtra', {
             height: '0', width: '0',
             playerVars: { autoplay: 1, controls: 0, loop: 0, playlist: '', rel: 0 },
@@ -1534,15 +1681,19 @@
                 e.target.setShuffle(true);
                 if (typeof e.target.setLoop === "function") e.target.setLoop(false);
                 if (pendingExtraPlaylist) {
-                  loadYouTubeExtra(pendingExtraPlaylist);
+                  const playlistPendiente = pendingExtraPlaylist;
                   pendingExtraPlaylist = null;
+                  loadYouTubeExtra(playlistPendiente);
                 }
-                if (!extraMonitorTimer) extraMonitorTimer = setInterval(supervisarPlaylistExtra, 200);
+                if (pendingExtraTransitionForce !== null) iniciarTransicionPlaylistExtra(pendingExtraTransitionForce);
               },
               onStateChange: manejarEstadoPlayerExtra,
               onError: manejarErrorPlaylistExtra
             }
           });
+        }
+        function crearPlayerExtraNext() {
+          if (!window.YT || playerExtraNext) return;
           playerExtraNext = new YT.Player('playerExtraNext', {
             height: '0', width: '0',
             playerVars: { autoplay: 0, controls: 0, rel: 0 },
@@ -1551,9 +1702,31 @@
                 playerExtraNextReady = true;
                 e.target.setVolume(0);
                 e.target.mute();
+                if (pendingExtraTransitionForce !== null) iniciarTransicionPlaylistExtra(pendingExtraTransitionForce);
               },
               onStateChange: manejarEstadoPlayerExtra,
               onError: manejarErrorPlaylistExtra
+            }
+          });
+        }
+        function crearPlayerRandom() {
+          if (!window.YT || playerRandom) return;
+          playerRandom = new YT.Player('yt-random-player', {
+            height: '0', width: '0',
+            playerVars: { autoplay: 1, controls: 0, rel: 0 },
+            events: {
+              onReady: e => {
+                playerRandomReady = true;
+                if (pendingRandomVideoId) {
+                  const videoPendiente = pendingRandomVideoId;
+                  pendingRandomVideoId = null;
+                  e.target.loadVideoById(videoPendiente);
+                }
+              },
+              onStateChange: event => {
+                if (event.data === YT.PlayerState.ENDED) finalizarReproduccionYT();
+              },
+              onError: () => finalizarReproduccionYT()
             }
           });
         }
@@ -1564,6 +1737,59 @@
           tag.src = 'https://www.youtube.com/iframe_api';
           tag.onerror = () => { youtubeApiLoading = false; };
           document.body.appendChild(tag);
+        }
+        function cancelarDesvanecidoPlaylistIntro() {
+          if (introFadeTimer) {
+            clearInterval(introFadeTimer);
+            introFadeTimer = null;
+          }
+        }
+        function reproducirPlaylistIntro() {
+          cancelarDesvanecidoPlaylistIntro();
+          playlistIntroActiva = true;
+          currentPlaylist = playlistIDs[10];
+          loadYouTube(currentPlaylist);
+        }
+        function desvanecerPlaylistIntro(callback) {
+          if (!playlistIntroActiva) {
+            callback();
+            return;
+          }
+          cancelarDesvanecidoPlaylistIntro();
+          const botonPauseIntro = document.getElementById("botonPause");
+          botonPauseIntro.disabled = true;
+          playlistActivaReproduciendo = false;
+          sincronizarDiscos();
+          if (!player || !playerReady) {
+            playlistIntroActiva = false;
+            botonPauseIntro.disabled = false;
+            callback();
+            return;
+          }
+
+          let volumenInicial = 30;
+          try {
+            const volumenActual = player.getVolume();
+            if (Number.isFinite(volumenActual)) volumenInicial = volumenActual;
+          } catch (_) {}
+
+          const inicio = Date.now();
+          introFadeTimer = setInterval(() => {
+            const progreso = Math.min((Date.now() - inicio) / 3000, 1);
+            const volumen = Math.round(volumenInicial * (1 - progreso));
+            try { player.setVolume(volumen); } catch (_) {}
+
+            if (progreso >= 1) {
+              cancelarDesvanecidoPlaylistIntro();
+              playlistIntroActiva = false;
+              try {
+                player.stopVideo();
+                player.setVolume(100);
+              } catch (_) {}
+              botonPauseIntro.disabled = false;
+              callback();
+            }
+          }, 50);
         }
         function loadYouTube(id) {
           playlistActivaReproduciendo = false;
@@ -1577,7 +1803,7 @@
           });
           const esInfo = id === playlistIDs[10] || id === playlistIDs[11];
           if (typeof player.unMute === "function") player.unMute();
-          player.setVolume(esInfo ? 70 : 100);
+          player.setVolume(esInfo ? 30 : 100);
           if (!esInfo && typeof player.setLoop === "function") player.setLoop(false);
           player.loadPlaylist({ listType: 'playlist', list: id, index: 0, suggestedQuality: 'large' });
           player.playVideo();
@@ -1586,15 +1812,30 @@
         function cancelarCicloExtra() {
           if (extraFadeTimer) { clearInterval(extraFadeTimer); extraFadeTimer = null; }
           extraTransition = null;
+          pendingExtraTransitionForce = null;
           if (playerExtraNext && typeof playerExtraNext.stopVideo === "function") playerExtraNext.stopVideo();
         }
         function detenerCicloExtra() {
           cancelarCicloExtra();
+          if (extraMonitorTimer) {
+            clearInterval(extraMonitorTimer);
+            extraMonitorTimer = null;
+          }
           if (playerExtra && typeof playerExtra.setVolume === "function") playerExtra.setVolume(0);
           if (playerExtraNext && typeof playerExtraNext.setVolume === "function") playerExtraNext.setVolume(0);
         }
         function iniciarTransicionPlaylistExtra(forzar = false) {
-          if (!playerExtraNextReady || !currentExtraPlaylist || extraTransition) return;
+          if (!currentExtraPlaylist || !playerExtra || !playerExtraReady || extraTransition) return;
+          if (!playerExtraNext) {
+            pendingExtraTransitionForce = forzar;
+            crearPlayerExtraNext();
+            return;
+          }
+          if (!playerExtraNextReady) {
+            pendingExtraTransitionForce = forzar;
+            return;
+          }
+          pendingExtraTransitionForce = null;
           extraTransition = { outgoing: playerExtra, incoming: playerExtraNext, playlist: currentExtraPlaylist, cued: false, force: forzar, started: false, elapsed: 0 };
           extraTransition.incoming.setVolume(0);
           extraTransition.incoming.unMute();
@@ -1678,9 +1919,18 @@
           } catch (_) {}
         }
         function loadYouTubeExtra(id) {
-          if (!window.YT || !playerExtra || !playerExtraReady || typeof playerExtra.loadPlaylist !== "function") {
+          if (!window.YT) {
             pendingExtraPlaylist = id;
             solicitarAPIYouTube();
+            return;
+          }
+          if (!playerExtra) {
+            pendingExtraPlaylist = id;
+            crearPlayerExtra();
+            return;
+          }
+          if (!playerExtraReady || typeof playerExtra.loadPlaylist !== "function") {
+            pendingExtraPlaylist = id;
             return;
           }
           cancelarCicloExtra();
@@ -1690,6 +1940,7 @@
           playerExtra.setVolume(10);
           playerExtra.loadPlaylist({ listType: 'playlist', list: id, index: 0, suggestedQuality: 'large' });
           if (typeof playerExtra.setLoop === "function") playerExtra.setLoop(false);
+          if (!extraMonitorTimer) extraMonitorTimer = setInterval(supervisarPlaylistExtra, 200);
         }
         window.onYouTubeIframeAPIReady = onYouTubeIframeAPIReady;
         document.getElementById("boton1").addEventListener("click", () => {
@@ -1697,6 +1948,7 @@
         });
         document.getElementById("confirmacionBoton1Si").addEventListener("click", () => {
           solicitarAPIYouTube();
+          reproducirPlaylistIntro();
           document.getElementById("confirmacionBoton1Overlay").style.display = "none";
           document.getElementById("parte1").classList.add("hidden");
           document.getElementById("parte2").classList.remove("hidden");
@@ -1736,6 +1988,7 @@
           botonPause.disabled = true;
           botonPause.classList.add("is-playing");
           if (!isPaused) {
+            mantenerDiscoDuranteFadeSalida = /^[1-9]$/.test(activeStyleIndex);
             reproductores.forEach(deck => deck.setVolume(100));
             isPaused = true;
             iconPause.className = "fa-solid fa-play";
@@ -1747,9 +2000,11 @@
               });
               botonPause.classList.remove("is-playing");
               botonPause.disabled = false;
+              mantenerDiscoDuranteFadeSalida = false;
               sincronizarDiscos();
             });
           } else {
+            mantenerDiscoDuranteFadeSalida = false;
             reproductores.forEach(deck => {
               deck.setVolume(0);
               deck.playVideo();
@@ -1766,7 +2021,7 @@
         };
         const playlist12Videos = [ "hBz-avUwksY", "4AfXqf2CE8A", "8TB4XgI23uo", "nIeGu4zZpiQ", "ZjM-CBv_4rc", "TWmOLEDW8Q8", "aELPikOUJFg", "D4c7ZG7r7QQ", "G7-dT9cTlDQ", "r9_oBKxn50Y" ];
         function reproducirPlaylistRandom() {
-          if (!playlist12Videos.length || !playerRandom || !player) return;
+          if (!playlist12Videos.length || !player) return;
           const botonYT = document.getElementById("botonYT");
           botonYT.disabled = true;
           botonYT.classList.add("is-playing");
@@ -1775,7 +2030,22 @@
           randomBackgroundPlayer = player;
           randomBackgroundPlayer.setVolume(80);
           const randomIndex = Math.floor(Math.random() * playlist12Videos.length);
-          playerRandom.loadVideoById(playlist12Videos[randomIndex]);
+          const videoId = playlist12Videos[randomIndex];
+          if (!window.YT) {
+            pendingRandomVideoId = videoId;
+            solicitarAPIYouTube();
+            return;
+          }
+          if (!playerRandom) {
+            pendingRandomVideoId = videoId;
+            crearPlayerRandom();
+            return;
+          }
+          if (!playerRandomReady) {
+            pendingRandomVideoId = videoId;
+            return;
+          }
+          playerRandom.loadVideoById(videoId);
         }
         function finalizarReproduccionYT() {
           restaurarVolumenFondo();
