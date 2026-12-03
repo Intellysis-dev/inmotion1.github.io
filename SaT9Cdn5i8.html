@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
   <head>
-    <title>InMotion1/S</title>
+    <title>InMotion1/S</title> <!-- ! -->
     <meta charset="UTF-8">
-    <meta name="version" content="ver.3.0.1">
+    <meta name="version" content="ver.3.0.1 (03122026)">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="owner" content="NVIV (AJTC)">
+    <meta name="rights" content="Prohibida la reproducción o distribución no autorizada.">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     <link rel="icon" href="https://lh3.googleusercontent.com/d/1ZVbqUh4gOAcn5pDp9lHpYkyM0UMeVrGs=s2000">
-    <meta name="copyright" content="© NVIV 2025. Todos los derechos reservados.">
     <style>
       html, body { margin: 0; padding: 0; overflow: hidden; width: 100vw; height: 100vh; background-color: #111; font-size: 15px; background-image: url('https://lh3.googleusercontent.com/d/1vj5zBMZduwk2uFZVLnamB0KlfRYPfA30=s3000'); background-repeat: no-repeat; background-size: cover; background-position: center; background-attachment: scroll; }
       * { box-sizing: border-box; }
@@ -118,22 +119,7 @@
       #confirmacionBoton1Si, #confirmacionBoton1No { min-width: 120px; max-width: 180px; padding: 9px 12px; border: none; border-radius: 20px; color: #FFF; font-size: 12px; line-height: 1.2; cursor: pointer; }
       #confirmacionBoton1Si { background: #FF0000; }
       #confirmacionBoton1No { background: #00B0F0; }
-      @media screen and (min-width: 768px) and (orientation: landscape) {
-        html, body { width: 100%; height: 100%; overflow: hidden; background: #000 !important; background-image: none !important; }
-        #appContainer { width: 100%; height: 100%; }
-        #loginContainer { left: 50%; top: 50%; right: auto; bottom: auto; transform: translate(-50%, -50%); width: min(56.25vh, 100vw); height: min(100vh, 177.7778vw); overflow: hidden; }
-        #loginContainer .wrapper { min-height: 100%; }
-        #app { display: block !important; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(56.25vh, 100vw); height: min(100vh, 177.7778vw); aspect-ratio: 9 / 16; overflow: hidden; background: #111; }
-        #blocker { display: none !important; }
-        .fullscreen, #blocker, #parte1, #parte2, #parte3 { width: 100%; height: 100%; }
-        #parte1, #parte2, #parte3 { left: 0; top: 0; }
-        #botones-estilos { width: 100%; }
-        .pagina-principal, .pagina-secundaria { width: 100%; height: 100%; }
-        .pagina-principal[data-index="11"] { height: 100%; overflow: hidden; }
-        .contenedor { height: 100%; }
-        .pagina-principal, .pg-config { scrollbar-width: none; -ms-overflow-style: none; }
-        .pagina-principal::-webkit-scrollbar, .pg-config::-webkit-scrollbar { display: none; width: 0; height: 0; }
-      }
+      @media screen and (min-width: 768px) and (orientation: landscape) { html, body { width: 100%; height: 100%; overflow: hidden; background: #000 !important; background-image: none !important; } #appContainer { width: 100%; height: 100%; } #loginContainer { left: 50%; top: 50%; right: auto; bottom: auto; transform: translate(-50%, -50%); width: min(56.25vh, 100vw); height: min(100vh, 177.7778vw); overflow: hidden; } #loginContainer .wrapper { min-height: 100%; } #app { display: block !important; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(56.25vh, 100vw); height: min(100vh, 177.7778vw); aspect-ratio: 9 / 16; overflow: hidden; background: #111; } #blocker { display: none !important; } .fullscreen, #blocker, #parte1, #parte2, #parte3 { width: 100%; height: 100%; } #parte1, #parte2, #parte3 { left: 0; top: 0; } #botones-estilos { width: 100%; } .pagina-principal, .pagina-secundaria { width: 100%; height: 100%; } .pagina-principal[data-index="11"] { height: 100%; overflow: hidden; } .contenedor { height: 100%; } .pagina-principal, .pg-config { scrollbar-width: none; -ms-overflow-style: none; } .pagina-principal::-webkit-scrollbar, .pg-config::-webkit-scrollbar { display: none; width: 0; height: 0; } }
     </style>
   </head>
   <body>
@@ -159,11 +145,11 @@
         </div>
         <div data-autor="NVIV">
           <div id="parte1" class="fullscreen center b1">
-            <button id="boton1"><img src="https://lh3.googleusercontent.com/d/19LDm4Mg8G7ipz3t9RZ9grg7pOAu5FcGy=s2000" class="overlay-img img_private" alt="title-1"></button>
+            <button id="boton1"><img src="https://lh3.googleusercontent.com/d/19LDm4Mg8G7ipz3t9RZ9grg7pOAu5FcGy=s2000" class="overlay-img img_private" alt="title-1"></button> <!-- ! -->
           </div>
           <div id="parte2" class="fullscreen hidden b2">
             <div class="pulsante-texto">
-              <img src="https://lh3.googleusercontent.com/d/1Hmsc2ft0LC0gKsyFqvQSG6KU0hro9Vfj=s2000" class="overlay-img2 img_private" alt="title-2">
+              <img src="https://lh3.googleusercontent.com/d/1Hmsc2ft0LC0gKsyFqvQSG6KU0hro9Vfj=s2000" class="overlay-img2 img_private" alt="title-2"> <!-- ! -->
             </div>
             <div id="botones-estilos" class="mt35">
               <button class="estilo-btn red" data-index="1"><i class="fa-solid fa-skull"></i></button>
@@ -183,12 +169,12 @@
           </div>
           <div id="parte3" class="fullscreen hidden">
             <div id="contenedor-paginas" class="pg-config">
-              
+              <!-- 1i -->
               <div class="pagina-principal nodisp" data-index="1">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1q4HlMZSJHQ_bPFwCFXYP_WYMBOaq_lDV=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ghlDpS1V2BT3IrR65XO2kT3veUzVoswo=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -203,68 +189,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Ym2Lg8gzMTbN5_nqSXbGIdMm2vsRZwgG=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 1p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/12DiYMEmqHYDPV7Jsxknar4ngAgg8Gdhu=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1gfYfzAS3o8Myk33PCbsk-v2vuj4ggD9C=s2000" class="w100" alt="red-9">
+                    <img src="https://lh3.googleusercontent.com/d/1gfYfzAS3o8Myk33PCbsk-v2vuj4ggD9C=s2000" class="w100" alt="red-9"> <!-- 1-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1DyrRCwdr4DjMM7JpsgITbWAH96E8Q9tq=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1NLRMRndGE1zw4crUPlVHYBIrLS9fCKUp=s2000" class="w100" alt="red-8">
+                    <img src="https://lh3.googleusercontent.com/d/1NLRMRndGE1zw4crUPlVHYBIrLS9fCKUp=s2000" class="w100" alt="red-8"> <!-- 1-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1UyFIDUKQLk_qAVMwWnWpOflRAIAXBFcA=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1G_PKkXv_SbmU6XxrCQoLKx95aba4IDGv=s2000" class="w100" alt="red-7">
+                    <img src="https://lh3.googleusercontent.com/d/1G_PKkXv_SbmU6XxrCQoLKx95aba4IDGv=s2000" class="w100" alt="red-7"> <!-- 1-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/163xpRWvX4zGy2h6DCASdHi_hYFKKMkq_=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1RwXMuf9q4jC5WkpKUEUKdkrOKrYakAFu=s2000" class="w100" alt="red-6">
+                    <img src="https://lh3.googleusercontent.com/d/1RwXMuf9q4jC5WkpKUEUKdkrOKrYakAFu=s2000" class="w100" alt="red-6"> <!-- 1-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/14vG7i5VbQhVN6cxCCfYt1_ZKaA1TvcoP=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/10-p_R1in7EjPBRy3c5Si3R8-s41wOLRo=s2000" class="w100" alt="red-5">
+                    <img src="https://lh3.googleusercontent.com/d/10-p_R1in7EjPBRy3c5Si3R8-s41wOLRo=s2000" class="w100" alt="red-5"> <!-- 1-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1HC98wUqZc4N6GFd9x5W2THCuzsiMomuP=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1sKxhYa2v-ZjUpfCRnzCH74vK0uXQg9Nz=s2000" class="w100" alt="red-4">
+                    <img src="https://lh3.googleusercontent.com/d/1sKxhYa2v-ZjUpfCRnzCH74vK0uXQg9Nz=s2000" class="w100" alt="red-4"> <!-- 1-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/10B_8F2JzKqIQwuWst2TcTzXStSmpTecA=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1YU5xrX_e8ts2ODKLv4ebOSjeD5wQrACj=s2000" class="w100" alt="red-3">
+                    <img src="https://lh3.googleusercontent.com/d/1YU5xrX_e8ts2ODKLv4ebOSjeD5wQrACj=s2000" class="w100" alt="red-3"> <!-- 1-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1_7Xb_XZWZtHS3FiMs110pqyC5waElCa5=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1kjFf8KVG2v6K0Qv5X_FTkzxqG0dgIIPN=s2000" class="w100" alt="red-2">
+                    <img src="https://lh3.googleusercontent.com/d/1kjFf8KVG2v6K0Qv5X_FTkzxqG0dgIIPN=s2000" class="w100" alt="red-2"> <!-- 1-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1MrKF8AOAuOV1tgIof_Q4igdozqMCx75l=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 1-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1DdWY91VdOZWKOetuaJAlhOZwAfczolkD=s2000" class="w100" alt="red-1">
+                    <img src="https://lh3.googleusercontent.com/d/1DdWY91VdOZWKOetuaJAlhOZwAfczolkD=s2000" class="w100" alt="red-1"> <!-- 1-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 2i -->
               <div class="pagina-principal nodisp" data-index="2">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1351IdzbOzZq-GPH2HldZ0QwCGJsp0dvb=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1LJjGvA5XqY3PZdGrKw90fwQJ7qpVH53Z=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -279,68 +265,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1pcXUbxnbdlsdEL9_iqzPNcXA_uRK1kSJ=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 2p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1yBG2GeShxJeNI8J_q-J_UygHdgZPqGF2=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1mS_rroT0PFShjSf626NjUtIDvkGHwX7F=s2000" class="w100" alt="black-9">
+                    <img src="https://lh3.googleusercontent.com/d/1mS_rroT0PFShjSf626NjUtIDvkGHwX7F=s2000" class="w100" alt="black-9"> <!-- 2-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Pwj9YbX1FUZdhyB8M3ZKeilsxfNoKeoZ=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1yJxU0BL0jAs3HjrwvaD6XO-BrJ8teu3p=s2000" class="w100" alt="black-8">
+                    <img src="https://lh3.googleusercontent.com/d/1yJxU0BL0jAs3HjrwvaD6XO-BrJ8teu3p=s2000" class="w100" alt="black-8"> <!-- 2-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1T_AKh1nW99I6Z2YtJyvTgYxSB2bQHwqy=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1aJXAkEHyp0gVvNDxSJUPd352eTYWNc0H=s2000" class="w100" alt="black-7">
+                    <img src="https://lh3.googleusercontent.com/d/1aJXAkEHyp0gVvNDxSJUPd352eTYWNc0H=s2000" class="w100" alt="black-7"> <!-- 2-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1lFFn74nSKZbM_yOptWEo2oCSjLvILZ9i=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1Kh76O3u6wD0oRM3Shho07-T4HoMAuwCB=s2000" class="w100" alt="black-6">
+                    <img src="https://lh3.googleusercontent.com/d/1Kh76O3u6wD0oRM3Shho07-T4HoMAuwCB=s2000" class="w100" alt="black-6"> <!-- 2-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1xf8yFNO7ueWKRCnfyxYrzJCzGcKv6AY_=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/18iqxVKDh666QfLIepum28tedZ38tMbCR=s2000" class="w100" alt="black-5">
+                    <img src="https://lh3.googleusercontent.com/d/18iqxVKDh666QfLIepum28tedZ38tMbCR=s2000" class="w100" alt="black-5"> <!-- 2-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1OaPk_OjA8kbKyhVqr3EQScDoGM0h-_RA=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1JlY-DsQ4I_E9KF0a3MaaPa5NL4fzF11X=s2000" class="w100" alt="black-4">
+                    <img src="https://lh3.googleusercontent.com/d/1JlY-DsQ4I_E9KF0a3MaaPa5NL4fzF11X=s2000" class="w100" alt="black-4"> <!-- 2-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/17e6ZFtiIVhXaQ2ZVKmcFIR-jvrtEWvdo=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1lO0NhzKDaRHBNEajTx9F8nE6tsWjkUg5=s2000" class="w100" alt="black-3">
+                    <img src="https://lh3.googleusercontent.com/d/1lO0NhzKDaRHBNEajTx9F8nE6tsWjkUg5=s2000" class="w100" alt="black-3"> <!-- 2-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1zcE9KJdY3HxrBFBRnmCPGZxcoChGPA-r=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1NuWQrebCD06ffB96peW47aBQL4kOVOmB=s2000" class="w100" alt="black-2">
+                    <img src="https://lh3.googleusercontent.com/d/1NuWQrebCD06ffB96peW47aBQL4kOVOmB=s2000" class="w100" alt="black-2"> <!-- 2-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1CGO0w1WPDvrVuxRBlgMfqVerQSyByRF7=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 2-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1gi6HYF_gY5rYLAZQGspm5NKpY-oadfKc=s2000" class="w100" alt="black-1">
+                    <img src="https://lh3.googleusercontent.com/d/1gi6HYF_gY5rYLAZQGspm5NKpY-oadfKc=s2000" class="w100" alt="black-1"> <!-- 2-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 3i -->
               <div class="pagina-principal nodisp" data-index="3">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1HtuNerJN02HF7l9BfyHweAGLbasYilsi=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/14q_08cF4i7JUlgu_1x0GTUu9RjlPdorK=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -355,68 +341,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1SgXV0QxkuodoIhDmWHXGVUzapruALAZi=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 3p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1rP6t_4a6fRAMxVEjHvYRPv_wnBFib6nt=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1sxQ3CdSc6M3-61BhFHTHBn7743ibkCGA=s2000" class="w100" alt="gray-9">
+                    <img src="https://lh3.googleusercontent.com/d/1sxQ3CdSc6M3-61BhFHTHBn7743ibkCGA=s2000" class="w100" alt="gray-9"> <!-- 3-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1IBy4jIcgQSAqUzsFr73BkkP55tw4gE4I=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1QplR0_fqCUn7oOdVyq_oOw2fE6ClwSfr=s2000" class="w100" alt="gray-8">
+                    <img src="https://lh3.googleusercontent.com/d/1QplR0_fqCUn7oOdVyq_oOw2fE6ClwSfr=s2000" class="w100" alt="gray-8"> <!-- 3-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1p6U6YlpaeF9BF9VPTlog2Xy21C3FiMci=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1S7foKzuRihQN22tMWm-QeDOdUmcARpXk=s2000" class="w100" alt="gray-7">
+                    <img src="https://lh3.googleusercontent.com/d/1S7foKzuRihQN22tMWm-QeDOdUmcARpXk=s2000" class="w100" alt="gray-7"> <!-- 3-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1h_NhJ6DlpA64ilBgvg01e8-d5wC6awg2=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1T4So21UqPwQYsGL2qPz8-IooKJu81J01=s2000" class="w100" alt="gray-6">
+                    <img src="https://lh3.googleusercontent.com/d/1T4So21UqPwQYsGL2qPz8-IooKJu81J01=s2000" class="w100" alt="gray-6"> <!-- 3-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1jIHOcJ6ZkCze95YxxG3Nk5BJ0_EcXFZW=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1E-y6jX8rsPFQxPD0N6JNshDlklRbCX3C=s2000" class="w100" alt="gray-5">
+                    <img src="https://lh3.googleusercontent.com/d/1E-y6jX8rsPFQxPD0N6JNshDlklRbCX3C=s2000" class="w100" alt="gray-5"> <!-- 3-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1tKkPkg__DroHrVnPlYbE0VJq56jn6kJb=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1TqMjMg2bB9TB5pMrZ8NI5f6KA_LwX3KV=s2000" class="w100" alt="gray-4">
+                    <img src="https://lh3.googleusercontent.com/d/1TqMjMg2bB9TB5pMrZ8NI5f6KA_LwX3KV=s2000" class="w100" alt="gray-4"> <!-- 3-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1xlN9-Un2CerrXlOU2n2XtPCe_dIIKYKx=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/149uxtZhWIYvfKT9AuACamPwIwXEXJ7EY=s2000" class="w100" alt="gray-3">
+                    <img src="https://lh3.googleusercontent.com/d/149uxtZhWIYvfKT9AuACamPwIwXEXJ7EY=s2000" class="w100" alt="gray-3"> <!-- 3-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/14Sg8ynWxz4ec5zLuZIrOtZ3U5uYqS07Y=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1QNPc2iHgAF6Vvt2zFE558Wxkph_jtR2_=s2000" class="w100" alt="gray-2">
+                    <img src="https://lh3.googleusercontent.com/d/1QNPc2iHgAF6Vvt2zFE558Wxkph_jtR2_=s2000" class="w100" alt="gray-2"> <!-- 3-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1lMD_d9_GJ22T0dpaqeFUkOBOORGJt-8Y=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 3-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1skOgG7MnRqUaAxp-DtKtgXUG5udZDD-z=s2000" class="w100" alt="gray-1">
+                    <img src="https://lh3.googleusercontent.com/d/1skOgG7MnRqUaAxp-DtKtgXUG5udZDD-z=s2000" class="w100" alt="gray-1"> <!-- 3-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 4i -->
               <div class="pagina-principal nodisp" data-index="4">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/18ZKi67rgv6SXD8KfUT_nk4PA34tgdTDr=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/15LEdQj7HhVGX3HrE6Y32-aoA547Y8A-y=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -431,68 +417,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1sqINvPZRlHDQZmsSLQykaME761PK3K4i=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 4p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1-a9YUNhx_xYf_bjZ8YHHBXNA2Y4PIBhN=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/160AycFrxmQfdGA2C3lgOsbDePJqZ1f54=s2000" class="w100" alt="white-9">
+                    <img src="https://lh3.googleusercontent.com/d/160AycFrxmQfdGA2C3lgOsbDePJqZ1f54=s2000" class="w100" alt="white-9"> <!-- 4-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Rtq_uoDnbb_x4u4JYgaU4MWhH47Etzbg=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1_eUYxHwwj5ZqJTstIFLOssTMm-S1ZNEt=s2000" class="w100" alt="white-8">
+                    <img src="https://lh3.googleusercontent.com/d/1_eUYxHwwj5ZqJTstIFLOssTMm-S1ZNEt=s2000" class="w100" alt="white-8"> <!-- 4-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1XekB_c8-QpZ70NJbCrowp4iE_ibL1jTm=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1o0Mu3DTWd0jUY2LkM0VSgXZHliVxDEAZ=s2000" class="w100" alt="white-7">
+                    <img src="https://lh3.googleusercontent.com/d/1o0Mu3DTWd0jUY2LkM0VSgXZHliVxDEAZ=s2000" class="w100" alt="white-7"> <!-- 4-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1g14jiketQ_Tl1Q2CbAwmVCUWeuw84vXe=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1KFXfHPTEfOEN0dPgvvNXjlMj_OJuuDtP=s2000" class="w100" alt="white-6">
+                    <img src="https://lh3.googleusercontent.com/d/1KFXfHPTEfOEN0dPgvvNXjlMj_OJuuDtP=s2000" class="w100" alt="white-6"> <!-- 4-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1RZkPWrMBhM3RuCveHYj3ZdGJv_3SJH8Z=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/14SCzcpLsRUDNWNSv1lOJVVWFn16TrAE4=s2000" class="w100" alt="white-5">
+                    <img src="https://lh3.googleusercontent.com/d/14SCzcpLsRUDNWNSv1lOJVVWFn16TrAE4=s2000" class="w100" alt="white-5"> <!-- 4-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/13WoMB5t9aUXxWiFVXOFj1D2y4czUBP33=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1V2jYtYeN8_sqWpwQdTAvGZ-78CHV-5mA=s2000" class="w100" alt="white-4">
+                    <img src="https://lh3.googleusercontent.com/d/1V2jYtYeN8_sqWpwQdTAvGZ-78CHV-5mA=s2000" class="w100" alt="white-4"> <!-- 4-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1rHCr7utudS7KdTk1X7-qYlackwJ6BYda=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1GdD2WEfI0wtwthfh8LkilTXLHX-kZjK6=s2000" class="w100" alt="white-3">
+                    <img src="https://lh3.googleusercontent.com/d/1GdD2WEfI0wtwthfh8LkilTXLHX-kZjK6=s2000" class="w100" alt="white-3"> <!-- 4-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1BSztAgbLKe6nKKwT_ponpUYSPgmy7_vE=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1fvxq8-lzFfvvIx2pyUd2EtDjznC_KNow=s2000" class="w100" alt="white-2">
+                    <img src="https://lh3.googleusercontent.com/d/1fvxq8-lzFfvvIx2pyUd2EtDjznC_KNow=s2000" class="w100" alt="white-2"> <!-- 4-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/11Z5_GGuJS7dQL2h3bQRMfezZrd7bltzf=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 4-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1iBul-S10ZPo0TIYdI29xfCWv0OdRNzWb=s2000" class="w100" alt="white-1">
+                    <img src="https://lh3.googleusercontent.com/d/1iBul-S10ZPo0TIYdI29xfCWv0OdRNzWb=s2000" class="w100" alt="white-1"> <!-- 4-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 5i -->
               <div class="pagina-principal nodisp" data-index="5">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/18ycUCYbouAdx6rdUD4qKpDv3Y3uvE5Ts=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1xGF8-bO7gAf6I12tDbU_pHkLMGj0MiiC=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -507,68 +493,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Ln25KIDzAdfKOuE0_-EshjIK-rpyiNbk=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 5p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ZTPvmMl6iUbIO2Fde7QJPDofHDapPeGl=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1tqATiJpme25yQrUf3Md_1Fibwnj1R4L2=s2000" class="w100" alt="pink-9">
+                    <img src="https://lh3.googleusercontent.com/d/1tqATiJpme25yQrUf3Md_1Fibwnj1R4L2=s2000" class="w100" alt="pink-9"> <!-- 5-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/15DAWjnxxYI0uimGZfMcjaUoRAT269CCV=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1SQZPXRVscxltmWSWo4TKZhPUecMARXTU=s2000" class="w100" alt="pink-8">
+                    <img src="https://lh3.googleusercontent.com/d/1SQZPXRVscxltmWSWo4TKZhPUecMARXTU=s2000" class="w100" alt="pink-8"> <!-- 5-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1EIQMYVGdaNxqt5fVEGcokkdYqNjXxZJ6=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1zfNDxR8O2sGe6Rv-U4SEet2y4E6zMBzs=s2000" class="w100" alt="pink-7">
+                    <img src="https://lh3.googleusercontent.com/d/1zfNDxR8O2sGe6Rv-U4SEet2y4E6zMBzs=s2000" class="w100" alt="pink-7"> <!-- 5-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Zi3CE91CBqQQZml1ZcTi7ZQ1-PA-5UQq=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1t8ySf0l_t3QH7ZVQwBHymOda4vv7BW5r=s2000" class="w100" alt="pink-6">
+                    <img src="https://lh3.googleusercontent.com/d/1t8ySf0l_t3QH7ZVQwBHymOda4vv7BW5r=s2000" class="w100" alt="pink-6"> <!-- 5-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1xnFxiizj4jGxhfoJ4yJ7LLzK0EIuX-jx=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1Kqd6Z7I70XZ1F19Vtivd_WvtpXFeewvN=s2000" class="w100" alt="pink-5">
+                    <img src="https://lh3.googleusercontent.com/d/1Kqd6Z7I70XZ1F19Vtivd_WvtpXFeewvN=s2000" class="w100" alt="pink-5"> <!-- 5-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1HJh3OdeSO4URGlGQRJ97D0kn9fTpYsso=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1wcCFFxI86rdDUpKsw43lWf4AgzwhTRef=s2000" class="w100" alt="pink-4">
+                    <img src="https://lh3.googleusercontent.com/d/1wcCFFxI86rdDUpKsw43lWf4AgzwhTRef=s2000" class="w100" alt="pink-4"> <!-- 5-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1q1Jj-xxvO37n4WCGJwD7GMVaGKBQaA-7=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/10ygdJN0Yk34AQc08guYQOB-Q2nKwoZI1=s2000" class="w100" alt="pink-3">
+                    <img src="https://lh3.googleusercontent.com/d/10ygdJN0Yk34AQc08guYQOB-Q2nKwoZI1=s2000" class="w100" alt="pink-3"> <!-- 5-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ostzIaolbho0FlL8tsdJ0YtcArOden4R=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1Us4QuFcVSnvHRuC7oI-H4DJdPL9M3gV2=s2000" class="w100" alt="pink-2">
+                    <img src="https://lh3.googleusercontent.com/d/1Us4QuFcVSnvHRuC7oI-H4DJdPL9M3gV2=s2000" class="w100" alt="pink-2"> <!-- 5-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1uCVDZ75Cg9E56zveWDAEb-5l8rWegSEV=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 5-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1sBKflF-pY1X3Q_e-wRE9zavV0OfNdFUv=s2000" class="w100" alt="pink-1">
+                    <img src="https://lh3.googleusercontent.com/d/1sBKflF-pY1X3Q_e-wRE9zavV0OfNdFUv=s2000" class="w100" alt="pink-1"> <!-- 5-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 6i -->
               <div class="pagina-principal nodisp" data-index="6">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1--7Neiw4-Ffnje5UKEtIZIgIVzqgQel7=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1vpXRoGFTyNrA0cWm9OEbRwlQD8kkKuEy=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -583,68 +569,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1r76cDLigHCMl-vFFoJ_WOmmSzisoggOK=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 6p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1x9C2IJ4JDhMI4cHzdFB5Hn1Kv4JjlPUG=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1DGThhM_JS1PIvz4RSpogPXheoOF7XmFd=s2000" class="w100" alt="blue-9">
+                    <img src="https://lh3.googleusercontent.com/d/1DGThhM_JS1PIvz4RSpogPXheoOF7XmFd=s2000" class="w100" alt="blue-9"> <!-- 6-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1xjrdCGLUpJ7hPOpyc4nq7bC3y27pF3hm=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CGunET2ATqtXgWV84gzJCyCoKxISnxX9=s2000" class="w100" alt="blue-8">
+                    <img src="https://lh3.googleusercontent.com/d/1CGunET2ATqtXgWV84gzJCyCoKxISnxX9=s2000" class="w100" alt="blue-8"> <!-- 6-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1IQ-MrrAGygP1NpcDKGmV4dOWnvCKFPTL=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1PFus2cpFZ7I86FGj_Q8Tg0sGVw8FqXYc=s2000" class="w100" alt="blue-7">
+                    <img src="https://lh3.googleusercontent.com/d/1PFus2cpFZ7I86FGj_Q8Tg0sGVw8FqXYc=s2000" class="w100" alt="blue-7"> <!-- 6-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1L03WwBbMVCYUb175Xi-nw62oEPv3RPI-=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1313zDii-25KmK2xC92VXSih-mUHDGj4t=s2000" class="w100" alt="blue-6">
+                    <img src="https://lh3.googleusercontent.com/d/1313zDii-25KmK2xC92VXSih-mUHDGj4t=s2000" class="w100" alt="blue-6"> <!-- 6-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1AnoijZRP0OS3cfVoBn2RBOKe3XzdF062=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1dDaevE8MF95jAS7q1HCCrurzy-9Tm1X_=s2000" class="w100" alt="blue-5">
+                    <img src="https://lh3.googleusercontent.com/d/1dDaevE8MF95jAS7q1HCCrurzy-9Tm1X_=s2000" class="w100" alt="blue-5"> <!-- 6-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1gRQchAqXWZroCMrUKrdCqZsPG8dgaGEV=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1hlJcDTcaWgrbbS7pLDbVm48GbnA8FgSg=s2000" class="w100" alt="blue-4">
+                    <img src="https://lh3.googleusercontent.com/d/1hlJcDTcaWgrbbS7pLDbVm48GbnA8FgSg=s2000" class="w100" alt="blue-4"> <!-- 6-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1k6O66Pgx0xPhE4GM-eOsNgGjkS0M6C6j=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1K80vIUmjBCzSjyd5_3RthwY49oOlK3-8=s2000" class="w100" alt="blue-3">
+                    <img src="https://lh3.googleusercontent.com/d/1K80vIUmjBCzSjyd5_3RthwY49oOlK3-8=s2000" class="w100" alt="blue-3"> <!-- 6-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1-WGfcGIynddfIWpPce59SqtPNy2rzAsX=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1n_U4zsk1SsVxlI4_Dgrh6NYRJuK6Mwpk=s2000" class="w100" alt="blue-2">
+                    <img src="https://lh3.googleusercontent.com/d/1n_U4zsk1SsVxlI4_Dgrh6NYRJuK6Mwpk=s2000" class="w100" alt="blue-2"> <!-- 6-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1k-C0EsApBw-75twnVLKYRo1WHhDuQvFd=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 6-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1zmflTYSZhxLzjAooCx-VVZhDDfanIQR9=s2000" class="w100" alt="blue-1">
+                    <img src="https://lh3.googleusercontent.com/d/1zmflTYSZhxLzjAooCx-VVZhDDfanIQR9=s2000" class="w100" alt="blue-1"> <!-- 6-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 7i -->
               <div class="pagina-principal nodisp" data-index="7">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/17pgITYh5P42Xe5SP2B78CNXpXq-GDOuI=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1oAqjzZlFcFU18oafNTKjA2VyPbFYipz1=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -659,68 +645,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ZrXzpEZUM8mh6S33M6ambVd9UrqZXKRk=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 7p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1VBwRQ7lCm3hXDFhtdtQy8fUWgu0buzdd=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1F7W0CNkhn3SCF3ITKW1egSl3gayjdJUL=s2000" class="w100" alt="orange-9">
+                    <img src="https://lh3.googleusercontent.com/d/1F7W0CNkhn3SCF3ITKW1egSl3gayjdJUL=s2000" class="w100" alt="orange-9"> <!-- 7-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1UT6P1blCBXqPVgLL-5z1aa5l7GJBAC6d=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1P3ouAd0PylHHlbCwDY5ECcBs_TW7IvIo=s2000" class="w100" alt="orange-8">
+                    <img src="https://lh3.googleusercontent.com/d/1P3ouAd0PylHHlbCwDY5ECcBs_TW7IvIo=s2000" class="w100" alt="orange-8"> <!-- 7-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/13TuKXKrsFxi98UpJUR4ZCmi4kPD4DY5i=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1igPYrTomlGn9jccjI7lg2FTi7S-yS8qP=s2000" class="w100" alt="orange-7">
+                    <img src="https://lh3.googleusercontent.com/d/1igPYrTomlGn9jccjI7lg2FTi7S-yS8qP=s2000" class="w100" alt="orange-7"> <!-- 7-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1UiZJbwYrNbdjw8z49u3zQBsUKvPoPazD=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1hIlTJDEu1TvKuwWD6PEMKSqqy8mdeEm5=s2000" class="w100" alt="orange-6">
+                    <img src="https://lh3.googleusercontent.com/d/1hIlTJDEu1TvKuwWD6PEMKSqqy8mdeEm5=s2000" class="w100" alt="orange-6"> <!-- 7-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1BfQgxZUXPXvSEYk7nZsH2qdQk3weyVND=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/12kNYyIe_EjWe95uSJnwO_vtBbVxJDCJK=s2000" class="w100" alt="orange-5">
+                    <img src="https://lh3.googleusercontent.com/d/12kNYyIe_EjWe95uSJnwO_vtBbVxJDCJK=s2000" class="w100" alt="orange-5"> <!-- 7-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1DMQsLvLH9kWJ0lYGHyWCjIFDA7ra3DlR=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1uhGSg4QfHANF4zjq4JrDEiaZ8vdoYPmj=s2000" class="w100" alt="orange-4">
+                    <img src="https://lh3.googleusercontent.com/d/1uhGSg4QfHANF4zjq4JrDEiaZ8vdoYPmj=s2000" class="w100" alt="orange-4"> <!-- 7-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1CgNkDJ3q_GBO7RYkTabC0z-tzGD3FXfR=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1wk5AA6v9rnLq4sRVJf9S2mH2CCb2naYd=s2000" class="w100" alt="orange-3">
+                    <img src="https://lh3.googleusercontent.com/d/1wk5AA6v9rnLq4sRVJf9S2mH2CCb2naYd=s2000" class="w100" alt="orange-3"> <!-- 7-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1lN0-luiCCLLsvsu06kWlekzuHqif6jPq=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1sWsMNJ_or2pIfiu09IvYw12OiDGmnQfw=s2000" class="w100" alt="orange-2">
+                    <img src="https://lh3.googleusercontent.com/d/1sWsMNJ_or2pIfiu09IvYw12OiDGmnQfw=s2000" class="w100" alt="orange-2"> <!-- 7-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/11Q6PutKwtKA8cN53_UmvdK26hI-Pafch=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 7-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1uhb43EmduOUAZmIywA9wo--4Int9u6mK=s2000" class="w100" alt="orange-1">
+                    <img src="https://lh3.googleusercontent.com/d/1uhb43EmduOUAZmIywA9wo--4Int9u6mK=s2000" class="w100" alt="orange-1"> <!-- 7-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 8i -->
               <div class="pagina-principal nodisp" data-index="8">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1u0SitxT295KvGw52iybZyCCPy1-pqZOw=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1qZrHwCS2nG3ITu2ZrYCiPhT829s75RQL=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -735,68 +721,68 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1jh9PpWmhtJCbhN57EItQljhoWqqSxU4I=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 8p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1gWiSDwBNei08YcefbWrx8QB4uhXLJyx9=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1Omfy0U4y7h7XHJbZo7fXJaqMQSgdkyms=s2000" class="w100" alt="green-9">
+                    <img src="https://lh3.googleusercontent.com/d/1Omfy0U4y7h7XHJbZo7fXJaqMQSgdkyms=s2000" class="w100" alt="green-9"> <!-- 8-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1BFP9TabVW7fE_ygBV2ednm4LxG4ae-K4=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1f2D_F38UvQd9QroS_aEIl2GLm97GeTt1=s2000" class="w100" alt="green-8">
+                    <img src="https://lh3.googleusercontent.com/d/1f2D_F38UvQd9QroS_aEIl2GLm97GeTt1=s2000" class="w100" alt="green-8"> <!-- 8-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/17brRZxDonZ-_-re9PLmAFfCeM6WLmW0l=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1PFl-W7JqPRJ6xqIWDWX00PEcfOeSMRbe=s2000" class="w100" alt="green-7">
+                    <img src="https://lh3.googleusercontent.com/d/1PFl-W7JqPRJ6xqIWDWX00PEcfOeSMRbe=s2000" class="w100" alt="green-7"> <!-- 8-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1IBFCZ5yS0cDEsNOR331hrs2UGS92GDhv=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1tjNKGwMYcL5eV9PJy88o5ljU9N2IvbE3=s2000" class="w100" alt="green-6">
+                    <img src="https://lh3.googleusercontent.com/d/1tjNKGwMYcL5eV9PJy88o5ljU9N2IvbE3=s2000" class="w100" alt="green-6"> <!-- 8-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1WHhgRkDO7xXzC4cENHBxCvpc_wSDSe0s=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1pARHZm8o8BnuKnMQef-ZXhfaBWkxJvkT=s2000" class="w100" alt="green-5">
+                    <img src="https://lh3.googleusercontent.com/d/1pARHZm8o8BnuKnMQef-ZXhfaBWkxJvkT=s2000" class="w100" alt="green-5"> <!-- 8-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1fQ9kOX9l6FJJQTyk-WogcHVUT_eiiwzI=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1GM9Ed4fe34Ckyv0OvANsGYe4D6yMk3Fc=s2000" class="w100" alt="green-4">
+                    <img src="https://lh3.googleusercontent.com/d/1GM9Ed4fe34Ckyv0OvANsGYe4D6yMk3Fc=s2000" class="w100" alt="green-4"> <!-- 8-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/13NL4hWbBW_AkwRw2eVGfATeqKmkgjeSV=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1e4_UmDYFPnJWA5BmbQqrw7QCYXC8xLli=s2000" class="w100" alt="green-3">
+                    <img src="https://lh3.googleusercontent.com/d/1e4_UmDYFPnJWA5BmbQqrw7QCYXC8xLli=s2000" class="w100" alt="green-3"> <!-- 8-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/19l0mi1GzhL5m4hmAzQZ0xu-NNh6sVssO=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1N-bcdG1j5Z_GYRRE4Om5DRGFnHkPZRhZ=s2000" class="w100" alt="green-2">
+                    <img src="https://lh3.googleusercontent.com/d/1N-bcdG1j5Z_GYRRE4Om5DRGFnHkPZRhZ=s2000" class="w100" alt="green-2"> <!-- 8-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1511C9L7BZ1kqj2eOZNQoGPEpIY9OhZx0=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 8-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1p6QSW4-WwFrO_CNEqSZSEYrNW69rbxtz=s2000" class="w100" alt="green-1">
+                    <img src="https://lh3.googleusercontent.com/d/1p6QSW4-WwFrO_CNEqSZSEYrNW69rbxtz=s2000" class="w100" alt="green-1"> <!-- 8-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 9i -->
               <div class="pagina-principal nodisp" data-index="9">
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1ON0FCMzcEZ6uEiwnbXBjiAm4bhF6uWFe=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- ! -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1">
+                    <img src="https://lh3.googleusercontent.com/d/1CA6_dtXLxwHxP_hV8scl1O8vUrnTKn1M=s2000" class="w100" alt="s1"> <!-- ! -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1AcEHH9It74xA15bZYBy1QRZvyb7fBAcX=s3000" onclick="this.querySelector('.texto-secundario').style.display = 
@@ -811,63 +797,63 @@
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1rumwnIfCgXZJfegsTQQf11jB0G4_0te6=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
                   this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
                 </div>
-                
+                <!-- 9p -->
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1BpYfr0pOY17p_GHUVLqTjtoJxRAz-Awj=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-9v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/11vH35J8vFV8f578X4qFLgiwEHvqJF2Hu=s2000" class="w100" alt="yellow-9">
+                    <img src="https://lh3.googleusercontent.com/d/11vH35J8vFV8f578X4qFLgiwEHvqJF2Hu=s2000" class="w100" alt="yellow-9"> <!-- 9-9t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1XeeqVX3-0-eXsO57OVnvcSa-7wNkEua_=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-8v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1YyHN66qNO4Kiclz15R2nVGvvzmSmuUv1=s2000" class="w100" alt="yellow-8">
+                    <img src="https://lh3.googleusercontent.com/d/1YyHN66qNO4Kiclz15R2nVGvvzmSmuUv1=s2000" class="w100" alt="yellow-8"> <!-- 9-8t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/18fU5VAC620JN5a05HrEdoIkFAsMlzymI=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-7v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1shPYUp9iGCpfQUL5GU4nZm3ttWyS_G3o=s2000" class="w100" alt="yellow-7">
+                    <img src="https://lh3.googleusercontent.com/d/1shPYUp9iGCpfQUL5GU4nZm3ttWyS_G3o=s2000" class="w100" alt="yellow-7"> <!-- 9-7t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1HVVOzj0vHFLH2JnYtn_ytS2OZsNyaB3S=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-6v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1_qMVvnkOUV5L4CVYJi6EynE3BvO3GAAg=s2000" class="w100" alt="yellow-6">
+                    <img src="https://lh3.googleusercontent.com/d/1_qMVvnkOUV5L4CVYJi6EynE3BvO3GAAg=s2000" class="w100" alt="yellow-6"> <!-- 9-6t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1WxHSRea8qiol1RrOuggPppC82Lw5b2bk=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-5v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1Hs_RkewoxibEYRQB8kcef9sOdcPZKl89=s2000" class="w100" alt="yellow-5">
+                    <img src="https://lh3.googleusercontent.com/d/1Hs_RkewoxibEYRQB8kcef9sOdcPZKl89=s2000" class="w100" alt="yellow-5"> <!-- 9-5t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1BC4SKZ-_XFzVKHOnrOJSVm-n0qx-YLpR=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-4v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1Uq5djddz1-Qr7KEiydGPfa4Ue_AcAPGe=s2000" class="w100" alt="yellow-4">
+                    <img src="https://lh3.googleusercontent.com/d/1Uq5djddz1-Qr7KEiydGPfa4Ue_AcAPGe=s2000" class="w100" alt="yellow-4"> <!-- 9-4t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1Trl_KXNy5OhT56ALvG6pTSMC-3HIwIJx=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-3v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1Py0RPk1O96e7C8WlX4diTzA3UOZo-tbF=s2000" class="w100" alt="yellow-3">
+                    <img src="https://lh3.googleusercontent.com/d/1Py0RPk1O96e7C8WlX4diTzA3UOZo-tbF=s2000" class="w100" alt="yellow-3"> <!-- 9-3t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/14Ifc4tm34Vhibe-WeDBN8KzqV9G0NsWe=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-2v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/17ORc96L1evMu6XFTF2udlgzW3VN2sXqV=s2000" class="w100" alt="yellow-2">
+                    <img src="https://lh3.googleusercontent.com/d/17ORc96L1evMu6XFTF2udlgzW3VN2sXqV=s2000" class="w100" alt="yellow-2"> <!-- 9-2t -->
                   </div>
                 </div>
                 <div class="pagina-secundaria" data-bg="https://lh3.googleusercontent.com/d/1M-gLJBA-3Muqs-caUCgR8f6zX0VG1A_P=s2000" onclick="this.querySelector('.texto-secundario').style.display = 
-                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';">
+                  this.querySelector('.texto-secundario').style.display === 'block' ? 'none' : 'block';"> <!-- 9-1v -->
                   <div class="texto-secundario img_private">
-                    <img src="https://lh3.googleusercontent.com/d/1nXPqNPo81yiA4PSVJauP0YXIlZLN7Jko=s2000" class="w100" alt="yellow-1">
+                    <img src="https://lh3.googleusercontent.com/d/1nXPqNPo81yiA4PSVJauP0YXIlZLN7Jko=s2000" class="w100" alt="yellow-1"> <!-- 9-1t -->
                   </div>
                 </div>
               </div>
-              
+              <!-- 10 -->
               <div class="pagina-principal nodisp b2" data-index="10">
                 <div class="pg-info img_private">
                   <div>
@@ -879,7 +865,7 @@
                   </div>
                 </div>
               </div>
-              
+              <!-- 11 -->
               <div class="pagina-principal nodisp b2" data-index="11">
                 <div class="pg-info">
                   <div>
@@ -937,7 +923,7 @@
       </div>
     </div>
     <script>
-      const LOGIN_ENABLED = 0; // setting //
+      const LOGIN_ENABLED = 0; // ! //
       if (LOGIN_ENABLED === 0) entrar();
       const checkem = { "inmotion@email.com": 1, "test1@email.com": 0, "test2@email.com": 0 };
       function validar(email) {
@@ -978,7 +964,19 @@
     <script>
       (() => {
         const playlistIDs = {
-          1: 'PLzRvuWZjOiCBlhDTn5xdVoD6x1z3ML0eH',  2: 'PLzRvuWZjOiCA4M3p6xVMjknupZO3LeQ1H',  3: 'PLzRvuWZjOiCCorGP0R90DPC-gTUJQRdTV',  4: 'PLzRvuWZjOiCDkuf8sOX-hkVbVGF7cb_No',  5: 'PLzRvuWZjOiCBlr8MLjOlAwonjco-Y1hKg', 6: 'PLzRvuWZjOiCDR0Rlh_1EV_pLzsYXAEM5n',  7: 'PLzRvuWZjOiCC5rbx5ywnXgkdfiVcNPEkf',  8: 'PLzRvuWZjOiCD5ENbn8exj-hwpEJhDlkKa',  9: 'PLzRvuWZjOiCCoNKoHKNQ0CdBmWyUjwBOg',  10: 'PLzRvuWZjOiCBDuu_URvAwtKL1R1u6g8_-', 11: 'PLzRvuWZjOiCBDuu_URvAwtKL1R1u6g8_-', 12: 'PLzRvuWZjOiCCL1fYH6KBePeC2AvfI1IHM', 13: 'PLzRvuWZjOiCAsPPEEYUmBkbtLUy86V2W6',
+          1: 'PLzRvuWZjOiCBlhDTn5xdVoD6x1z3ML0eH', // ! //
+          2: 'PLzRvuWZjOiCA4M3p6xVMjknupZO3LeQ1H', // ! //
+          3: 'PLzRvuWZjOiCCorGP0R90DPC-gTUJQRdTV', // ! //
+          4: 'PLzRvuWZjOiCDkuf8sOX-hkVbVGF7cb_No', // ! //
+          5: 'PLzRvuWZjOiCBlr8MLjOlAwonjco-Y1hKg', // ! //
+          6: 'PLzRvuWZjOiCDR0Rlh_1EV_pLzsYXAEM5n', // ! //
+          7: 'PLzRvuWZjOiCC5rbx5ywnXgkdfiVcNPEkf', // ! //
+          8: 'PLzRvuWZjOiCD5ENbn8exj-hwpEJhDlkKa', // ! //
+          9: 'PLzRvuWZjOiCCoNKoHKNQ0CdBmWyUjwBOg', // ! //
+          10: 'PLzRvuWZjOiCBDuu_URvAwtKL1R1u6g8_-', // ! //
+          11: 'PLzRvuWZjOiCBDuu_URvAwtKL1R1u6g8_-', // ! //
+          12: 'PLzRvuWZjOiCCL1fYH6KBePeC2AvfI1IHM', // ! //
+          13: 'PLzRvuWZjOiCAsPPEEYUmBkbtLUy86V2W6', // ! //
         };
         let currentPlaylist = '';
         let playlistActivaReproduciendo = false;
@@ -1028,7 +1026,6 @@
         let fadeTimer = null;
         let volumeFadeTimer = null;
         let fadeTransition = null;
-
         function cancelarTransicionPrincipal({ restaurarSalida = true, detenerEntrada = true } = {}) {
           if (fadeTimer) {
             clearInterval(fadeTimer);
@@ -1048,7 +1045,6 @@
           }
           fadeTransition = null;
         }
-
         function asegurarPantallaCompleta() {
           if (document.fullscreenElement) return;
           const elem = document.documentElement;
@@ -1099,9 +1095,6 @@
             const pauseIcon = document.querySelector("#botonPause i");
             if (pauseIcon) pauseIcon.className = "fa-solid fa-pause";
             if (idx === "10" || idx === "11") {
-              // Información y contacto no deben interrumpir la playlist introductoria.
-              // Si el usuario entra aquí mientras se desvanece, se cancela el fade
-              // y se recupera el volumen original sin reiniciar la playlist.
               if (playlistIntroActiva && introFadeTimer) {
                 cancelarDesvanecidoPlaylistIntro();
                 document.getElementById("botonPause").disabled = false;
@@ -1145,19 +1138,16 @@
             actualizarVisibilidadBotonDisco();
           };
         });
-
         function actualizarVisibilidadBotonDisco() {
           const boton = document.getElementById("botonDisco");
           const pagina = document.querySelector(`.pagina-principal[data-index="${activeStyleIndex}"]`);
           boton.style.display = /^[1-9]$/.test(activeStyleIndex) && pagina && pagina.scrollTop > 1 ? "" : "none";
         }
-
         document.querySelectorAll(".pagina-principal").forEach(pagina => {
           pagina.addEventListener("scroll", () => {
             if (pagina.dataset.index === activeStyleIndex) actualizarVisibilidadBotonDisco();
           }, { passive: true });
         });
-
         const boton12Control = document.getElementById("boton12");
         boton12Control.addEventListener("pointerdown", () => {
           if (!boton12Control.disabled) boton12Control.classList.add("presionado");
@@ -1169,9 +1159,6 @@
           const boton12 = document.getElementById("boton12");
           if (boton12.disabled) return;
           cancelarRetardoInicioDisco();
-
-          // Si se regresa antes de terminar el fade introductorio, se cancela
-          // y se restaura la playlist de introducción a su volumen habitual.
           const fadeIntroEnCurso = playlistIntroActiva && Boolean(introFadeTimer);
           if (fadeIntroEnCurso) {
             cancelarDesvanecidoPlaylistIntro();
@@ -1186,9 +1173,6 @@
               }
             } catch (_) {}
           }
-
-          // Al regresar desde información/contacto, la playlist introductoria
-          // continúa sin pausa. Desde un contenido, se desvanece antes de volver al menú.
           const conservarPlaylistIntro = playlistIntroActiva;
           mantenerDiscoDuranteFadeSalida = !conservarPlaylistIntro && /^[1-9]$/.test(activeStyleIndex);
           const reproductores = obtenerReproductoresPausa().filter(deck =>
@@ -1198,10 +1182,7 @@
             try { return { deck, volumen: deck.getVolume() }; }
             catch (_) { return { deck, volumen: 100 }; }
           });
-
           cancelarDesvanecidoVolumen();
-          // Evita que la transición entre canciones siga modificando el volumen
-          // mientras el botón de salida ejecuta su propio desvanecimiento.
           cancelarTransicionPrincipal({ restaurarSalida: false, detenerEntrada: false });
           boton12.disabled = true;
           botonPause.disabled = true;
@@ -1237,8 +1218,6 @@
               document.getElementById("parte2").classList.remove("hidden");
               boton12.disabled = false;
               if (!conservarPlaylistIntro) {
-                // Al volver desde uno de los nueve contenidos, reactiva la playlist
-                // introductoria automáticamente en el menú de selección.
                 reproducirPlaylistIntro();
                 isPaused = false;
                 iconPause.className = "fa-solid fa-pause";
@@ -1304,7 +1283,6 @@
         let retardoInicioDiscoActivo = false;
         let retardoInicioDiscoTimer = null;
         let mantenerDiscoDuranteFadeSalida = false;
-
         function cancelarRetardoInicioDisco() {
           if (retardoInicioDiscoTimer) {
             clearTimeout(retardoInicioDiscoTimer);
@@ -1312,7 +1290,6 @@
           }
           retardoInicioDiscoActivo = false;
         }
-
         function iniciarRetardoInicioDisco() {
           cancelarRetardoInicioDisco();
           retardoInicioDiscoActivo = true;
@@ -1326,13 +1303,11 @@
           const preparados = [...discoGifs.values()].filter(disco => {
             return disco.imageLoading || (disco.image.complete && disco.image.naturalWidth > 0);
           });
-
           while (preparados.length > maxDiscosEnMemoria) {
             const candidatos = preparados
               .filter(disco => disco !== protegido && disco.index !== activeStyleIndex)
               .sort((a, b) => a.ultimoUso - b.ultimoUso);
             if (!candidatos.length) return;
-
             const liberar = candidatos[0];
             liberar.image.removeAttribute("src");
             liberar.imageLoading = false;
@@ -1349,18 +1324,15 @@
           disco.imageLoading = false;
         }
         function precalentarDisco(indice) {
-          // Nunca prepara GIF de estilos que no estén activos y visibles.
           if (String(indice) !== String(activeStyleIndex)) return;
           const slide = document.querySelector(`.pagina-principal[data-index="${indice}"] > .pagina-secundaria:first-child`);
           const disco = slide && discoGifs.get(slide);
           if (!disco || disco.slide.dataset.fondoVisible !== "true") return;
-
           disco.ultimoUso = ++relojDiscos;
           if (disco.imageLoading || disco.image.complete && disco.image.naturalWidth) {
             recortarCacheDiscos(disco);
             return;
           }
-
           disco.imageLoading = true;
           disco.image.decoding = "async";
           disco.image.fetchPriority = "high";
@@ -1381,22 +1353,18 @@
         }
         function capturarFotogramaDisco(disco) {
           if (!disco.image.complete || !disco.image.naturalWidth || !disco.context) return false;
-
           const ratio = Math.min(window.devicePixelRatio || 1, 2);
           const width = Math.max(1, Math.round(disco.slide.clientWidth * ratio));
           const height = Math.max(1, Math.round(disco.slide.clientHeight * ratio));
-
           if (disco.canvas.width !== width || disco.canvas.height !== height) {
             disco.canvas.width = width;
             disco.canvas.height = height;
           }
-
           const scale = Math.max(width / disco.image.naturalWidth, height / disco.image.naturalHeight);
           const drawWidth = disco.image.naturalWidth * scale;
           const drawHeight = disco.image.naturalHeight * scale;
           const x = (width - drawWidth) / 2;
           const y = (height - drawHeight) / 2;
-
           try {
             disco.context.clearRect(0, 0, width, height);
             disco.context.drawImage(disco.image, x, y, drawWidth, drawHeight);
@@ -1407,18 +1375,13 @@
             return false;
           }
         }
-
         function detenerCapturaDisco(disco, congelar) {
-          // Mantiene visible el fotograma capturado mientras el GIF está detenido.
           if (congelar && disco.hasFrame) {
             disco.canvas.style.display = "block";
             return;
           }
-
           disco.canvas.style.display = "none";
-
           if (!congelar) {
-            // Libera el búfer grande cuando el estilo deja de estar activo o vuelve a animarse.
             if (disco.canvas.width !== 1) disco.canvas.width = 1;
             if (disco.canvas.height !== 1) disco.canvas.height = 1;
             disco.hasFrame = false;
@@ -1442,31 +1405,23 @@
           image.onload = () => { disco.imageLoading = false; sincronizarDiscos(); };
           image.onerror = () => { disco.imageLoading = false; };
         }
-        // Los GIF no se precargan al pasar el cursor: sólo se solicita el del reel visible.
         function sincronizarDiscos() {
           const reproduciendo = playlistActivaReproduciendo && (!isPaused || mantenerDiscoDuranteFadeSalida) && !retardoInicioDiscoActivo && [player, fadeTransition && fadeTransition.incoming].some(deck => {
             try { return deck && deck.getPlayerState() === YT.PlayerState.PLAYING; } catch (_) { return false; }
           });
-
           discoGifs.forEach(disco => {
             const activo = disco.index === activeStyleIndex;
             const visible = activo && disco.slide.dataset.fondoVisible === "true";
             const imagenLista = disco.image.complete && disco.image.naturalWidth > 0;
-
             if (!visible) {
-              // Al salir del área visible se retira el fondo animado y se libera su decodificador.
               disco.slide.classList.remove("fondo-visible");
               disco.slide.style.removeProperty("--slide-bg-image");
               detenerCapturaDisco(disco, false);
               liberarImagenDisco(disco);
               return;
             }
-
             disco.ultimoUso = ++relojDiscos;
-
             if (reproduciendo) {
-              // Durante la reproducción sólo se anima el GIF CSS visible; no se mantiene
-              // una segunda instancia Image del mismo GIF.
               liberarImagenDisco(disco);
               disco.frozen = false;
               detenerCapturaDisco(disco, false);
@@ -1474,26 +1429,21 @@
               disco.slide.classList.add("fondo-visible");
               return;
             }
-
-            // En pausa se carga temporalmente una sola instancia para capturar un fotograma.
             disco.slide.classList.remove("fondo-visible");
             if (!imagenLista) {
               precalentarDisco(disco.index);
               detenerCapturaDisco(disco, false);
               return;
             }
-
             if (!disco.frozen) {
               disco.frozen = capturarFotogramaDisco(disco);
               liberarImagenDisco(disco);
             }
-
             detenerCapturaDisco(disco, disco.frozen && disco.hasFrame);
           });
           recortarCacheDiscos();
         }
         const precargasFondos = new Map();
-        // Limita los fondos preparados para reducir memoria y decodificación simultánea.
         const maxFondosEnCache = 4;
         let relojFondos = 0;
         function recortarCacheFondos() {
@@ -1560,20 +1510,17 @@
               const recurso = precargasFondos.get(el);
               if (recurso) {
                 recurso.ultimoUso = ++relojFondos;
-                // Si sigue descargándose y ya no está cerca, reduce su prioridad.
                 if (!recurso.cargado && recurso.image) recurso.image.fetchPriority = "low";
               }
               recortarCacheFondos();
             }
           });
-        // Precarga sólo dentro de una pantalla de proximidad.
         }, { root: null, rootMargin: "100% 0px", threshold: 0 });
         const observerVisibilidadFondos = new IntersectionObserver(entries => {
           entries.forEach(entry => {
             const el = entry.target;
             el.dataset.fondoVisible = entry.isIntersecting && entry.intersectionRatio >= 0.5 ? "true" : "false";
             if (el.dataset.discoGif === "true") {
-              // El GIF sólo se reproduce cuando su slide ocupa al menos la mitad del viewport.
               sincronizarDiscos();
               return;
             }
@@ -1712,7 +1659,6 @@
               onError: manejarErrorPlayer
             }
           });
-          // Los reproductores auxiliares sólo se crean si ya existe una petición pendiente.
           if (pendingExtraPlaylist) crearPlayerExtra();
           if (pendingRandomVideoId) crearPlayerRandom();
           if (pendingExtraTransitionForce !== null) crearPlayerExtraNext();
@@ -1803,37 +1749,27 @@
             callback();
             return;
           }
-
           cancelarDesvanecidoPlaylistIntro();
           const botonPauseIntro = document.getElementById("botonPause");
           botonPauseIntro.disabled = true;
-
-          // Mientras se desvanece la playlist introductoria, el GIF permanece
-          // congelado en su primer fotograma hasta que termine el retardo de 3 segundos.
           playlistActivaReproduciendo = false;
           sincronizarDiscos();
-
-          // Si el reproductor aún no está listo, sustituye la petición pendiente
-          // por la playlist del estilo seleccionado, sin desvanecer audio inexistente.
           if (!player || !playerReady) {
             playlistIntroActiva = false;
             botonPauseIntro.disabled = false;
             callback();
             return;
           }
-
           let volumenInicial = 30;
           try {
             const volumenActual = player.getVolume();
             if (Number.isFinite(volumenActual)) volumenInicial = volumenActual;
           } catch (_) {}
-
           const inicio = Date.now();
           introFadeTimer = setInterval(() => {
             const progreso = Math.min((Date.now() - inicio) / 3000, 1);
             const volumen = Math.round(volumenInicial * (1 - progreso));
             try { player.setVolume(volumen); } catch (_) {}
-
             if (progreso >= 1) {
               cancelarDesvanecidoPlaylistIntro();
               playlistIntroActiva = false;
@@ -1862,7 +1798,6 @@
           if (!esInfo && typeof player.setLoop === "function") player.setLoop(false);
           player.loadPlaylist({ listType: 'playlist', list: id, index: 0, suggestedQuality: 'large' });
           player.playVideo();
-
         }
         function cancelarCicloExtra() {
           if (extraFadeTimer) { clearInterval(extraFadeTimer); extraFadeTimer = null; }
@@ -2074,7 +2009,7 @@
             });
           }
         };
-        const playlist12Videos = [ "hBz-avUwksY", "4AfXqf2CE8A", "8TB4XgI23uo", "nIeGu4zZpiQ", "ZjM-CBv_4rc", "TWmOLEDW8Q8", "aELPikOUJFg", "D4c7ZG7r7QQ", "G7-dT9cTlDQ", "r9_oBKxn50Y" ];
+        const playlist12Videos = [ "hBz-avUwksY", "4AfXqf2CE8A", "8TB4XgI23uo", "nIeGu4zZpiQ", "ZjM-CBv_4rc", "TWmOLEDW8Q8", "aELPikOUJFg", "D4c7ZG7r7QQ", "G7-dT9cTlDQ", "r9_oBKxn50Y" ]; // ! //
         function reproducirPlaylistRandom() {
           if (!playlist12Videos.length || !player) return;
           const botonYT = document.getElementById("botonYT");
