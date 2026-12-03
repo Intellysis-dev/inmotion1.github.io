@@ -1,6 +1,6 @@
-# InMotion1 S (2026).
+# InMotion1 (2026).
 
-  **InMotion1 S** es un proyecto web interactivo desarrollado por NVIV (AJTC). Integra música, contenido visual y navegación mediante una interfaz dinámica diseñada para ofrecer una experiencia de exploración digital.
+  **InMotion1** es un proyecto web interactivo desarrollado por NVIV (AJTC). Integra música, contenido visual y navegación mediante una interfaz dinámica diseñada para ofrecer una experiencia de exploración digital.
 
 ## Características
 
@@ -15,11 +15,10 @@
 
 ## Clasificación
 
-  - Apto para todo el público: No contiene violencia, ni lenguaje fuerte, ni insinuaciones sexuales, ni uso de drogas. No existe contenido censurado y bajo la clasificación para mayores de 18 años.
-
-  - Modalidad S, contiene
+  - Modalidad S, contiene:
     - Tracks de música Electrónica clasificación 3 estrellas.
     - Publicaciones informativas aptas para todo el público. Las publicaciones informativas se refieren a contenido que informa sobre un tema o noticia en particular del mundo, es información.
+    - Apto para todo el público: No contiene violencia, ni lenguaje fuerte, ni insinuaciones sexuales, ni uso de drogas. No existe contenido censurado y bajo la clasificación para mayores de 18 años.
 
 ## Versión
 
